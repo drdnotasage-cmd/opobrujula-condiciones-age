@@ -21,6 +21,9 @@ class Tests(unittest.TestCase):
     def test_headers(self):
         self.assertEqual(header_key('Méritos específicos'),'meritos')
         self.assertEqual(header_key('Complemento específico'),'complemento_especifico_publicado')
+    def test_ministerio_universidades(self):
+        xml=b'<documento><metadatos><identificador>BOE-A-2020-1</identificador><departamento>Ministerio de Universidades</departamento></metadatos><texto/></documento>'
+        self.assertFalse(parse_document(xml,'BOE-A-2020-1')['excluido_ambito'])
     def test_split(self):
         self.assertEqual(split_info('Funciones: Archivo. Méritos específicos: Experiencia.')['funciones'],'Archivo.')
 if __name__=='__main__': unittest.main()
