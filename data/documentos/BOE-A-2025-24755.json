@@ -1,0 +1,52 @@
+{
+  "boe_id": "BOE-A-2025-24755",
+  "titulo": "Resolución de 2 de diciembre de 2025, del Consejo de Transparencia y Buen Gobierno, A.A.I., por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2025-12-05",
+  "ministerio": "Ministerio para la Transformación Digital y de la Función Pública",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24755",
+  "excluido_ambito": false,
+  "tablas": 2,
+  "tablas_reconocidas": 2,
+  "avisos": [
+    "Tabla 1: 1 filas con formato no reconocido",
+    "Tabla 2: 1 filas con formato no reconocido",
+    "PDF página 18: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2025-24755",
+      "fecha_publicacion": "2025-12-05",
+      "ministerio_publicador": "Ministerio para la Transformación Digital y de la Función Pública",
+      "unidad_publicada": "Subdirección General de Reclamaciones de Ámbito Estatal",
+      "orden": "3",
+      "plazas": "1",
+      "codigo_rpt": "2568313",
+      "denominacion": "Jefe/Jefa de equipo de atención al ciudadano.",
+      "provincia": "",
+      "localidad": "",
+      "ubicacion_original": "Madrid.",
+      "nivel": "18",
+      "complemento_especifico_publicado": "5.626,04",
+      "subgrupos_admitidos": "C1/C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "1. Tramitación electrónica de expedientes de reclamación a través de sede electrónica y registro electrónico. 2. Preparación de expedientes para su remisión a los Juzgados de lo contencioso-administrativo y seguimiento de los mismos. 3. Atención telefónica y presencial a los ciudadanos.",
+      "perfil_formativo": "Gestión administrativa.",
+      "meritos": "1. Experiencia en tareas similares a las de la función 1 (máx: 10 pts). 2. Experiencia en tareas similares a las de la función 2 (máx: 5 pts). 3. Experiencia en tareas similares a las de la función 3 (máx: 10 pts).",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "Descripción del puesto de trabajo: 1. Tramitación electrónica de expedientes de reclamación a través de sede electrónica y registro electrónico. 2. Preparación de expedientes para su remisión a los Juzgados de lo contencioso-administrativo y seguimiento de los mismos. 3. Atención telefónica y presencial a los ciudadanos. Perfil formativo/Cursos de formación: Gestión administrativa. Méritos específicos: 1. Experiencia en tareas similares a las de la función 1 (máx: 10 pts). 2. Experiencia en tareas similares a las de la función 2 (máx: 5 pts). 3. Experiencia en tareas similares a las de la función 3 (máx: 10 pts).",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24755",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "XML",
+      "pagina_pdf": ""
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 2,
+  "pdf_puestos_anadidos": 0
+}

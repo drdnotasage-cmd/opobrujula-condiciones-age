@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2025-10419",
+  "titulo": "Resolución de 20 de mayo de 2025, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Organismo Autónomo Agencia Nacional de Evaluación de la Calidad y Acreditación.",
+  "fecha_publicacion": "2025-05-27",
+  "ministerio": "Ministerio de Ciencia, Innovación y Universidades",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-10419",
+  "excluido_ambito": false,
+  "tablas": 4,
+  "tablas_reconocidas": 4,
+  "avisos": [
+    "Tabla 4: 1 filas con formato no reconocido",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2025-10419",
+      "fecha_publicacion": "2025-05-27",
+      "ministerio_publicador": "Ministerio de Ciencia, Innovación y Universidades",
+      "unidad_publicada": "Dirección",
+      "orden": "5",
+      "plazas": "1",
+      "codigo_rpt": "5596408",
+      "denominacion": "JEFE/JEFA DE NEGOCIADO.",
+      "provincia": "MADRID.",
+      "localidad": "MADRID.",
+      "ubicacion_original": "– MADRID. – MADRID.",
+      "nivel": "18",
+      "complemento_especifico_publicado": "4.040,40",
+      "subgrupos_admitidos": "C1 C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "1. Gestión de expedientes de gasto y comisiones de servicio. 2. Gestión y tramitación de expedientes dentro del ámbito de sus competencias, incluidos los recibidos por GEISER. 3. Gestión y modelización de bases de datos. 4. Realización de tareas departamentales de manera síncrona utilizando herramientas colaborativas. 5. Atender cuentas de correo institucionales, derivando en caso necesario la consulta, según las indicaciones recibidas.",
+      "perfil_formativo": "Apoyo a la gestión administrativa y económica",
+      "meritos": "1. Experiencia y/o conocimiento en tareas similares a las de la Función 1 (máx.: 4,00 pts.). 2. Experiencia y/o conocimiento en tareas similares a las de la Función 2 (máx.: 7,00 pts.). 3. Experiencia y/o conocimiento en tareas similares a las de la Función 3 (máx.: 7,00 pts.). 4. Experiencia y/o conocimiento en tareas similares a las de la Función 4 (máx.: 6,00 pts.). 5. Experiencia y/o conocimiento en tareas similares a las de la Función 5 (máx.: 6,00 pts.).",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "Descripción del puesto de trabajo: 1. Gestión de expedientes de gasto y comisiones de servicio. 2. Gestión y tramitación de expedientes dentro del ámbito de sus competencias, incluidos los recibidos por GEISER. 3. Gestión y modelización de bases de datos. 4. Realización de tareas departamentales de manera síncrona utilizando herramientas colaborativas. 5. Atender cuentas de correo institucionales, derivando en caso necesario la consulta, según las indicaciones recibidas. Perfil formativo/Cursos de formación: Apoyo a la gestión administrativa y económica Méritos específicos: 1. Experiencia y/o conocimiento en tareas similares a las de la Función 1 (máx.: 4,00 pts.). 2. Experiencia y/o conocimiento en tareas similares a las de la Función 2 (máx.: 7,00 pts.). 3. Experiencia y/o conocimiento en tareas similares a las de la Función 3 (máx.: 7,00 pts.). 4. Experiencia y/o conocimiento en tareas similares a las de la Función 4 (máx.: 6,00 pts.). 5. Experiencia y/o conocimiento en tareas similares a las de la Función 5 (máx.: 6,00 pts.).",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-10419",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "XML",
+      "pagina_pdf": ""
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 5,
+  "pdf_puestos_anadidos": 0
+}

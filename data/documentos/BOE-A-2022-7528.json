@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2022-7528",
+  "titulo": "Resolución de 26 de abril de 2022, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Oficina Española de Patentes y Marcas, O.A.",
+  "fecha_publicacion": "2022-05-09",
+  "ministerio": "Ministerio de Industria, Comercio y Turismo",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-7528",
+  "excluido_ambito": false,
+  "tablas": 2,
+  "tablas_reconocidas": 2,
+  "avisos": [
+    "Tabla 2: 1 filas con formato no reconocido",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2022-7528",
+      "fecha_publicacion": "2022-05-09",
+      "ministerio_publicador": "Ministerio de Industria, Comercio y Turismo",
+      "unidad_publicada": "DEPTO. DE COORDINACION JURIDICA Y RELAC.",
+      "orden": "22",
+      "plazas": "1",
+      "codigo_rpt": "3316203",
+      "denominacion": "SECRETARIO/SECRETARIA DE SUBDIRECTOR GENERAL",
+      "provincia": "",
+      "localidad": "",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "16",
+      "complemento_especifico_publicado": "6.778,52",
+      "subgrupos_admitidos": "C1 C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "– Gestión general de secretaría, como archivo y organización de la documentación, despacho de correspondencia, organización de viajes, reuniones y eventos, llamadas telefónicas y recepción de visitas. – Diseño y mantenimiento de documentación en los programas del entorno office.",
+      "perfil_formativo": "– Propiedad Industrial. – Word. – Excel.",
+      "meritos": "1) Desempeño de funciones similares a las descritas en el puesto. 2) Experiencia en el manejo de aplicaciones de ofimática. 3) Conocimientos de inglés.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-7528",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "XML",
+      "pagina_pdf": ""
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 11,
+  "pdf_puestos_anadidos": 0
+}

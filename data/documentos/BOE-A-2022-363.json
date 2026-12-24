@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2022-363",
+  "titulo": "Resolución de 27 de diciembre de 2021, de la Dirección de la Agencia Estatal de Seguridad Ferroviaria, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2022-01-10",
+  "ministerio": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-363",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "PDF página 20: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2022-363",
+      "fecha_publicacion": "2022-01-10",
+      "ministerio_publicador": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+      "unidad_publicada": "",
+      "orden": "6",
+      "plazas": "1",
+      "codigo_rpt": "2875430",
+      "denominacion": "ANALISTA FUNCIONAL",
+      "provincia": "",
+      "localidad": "MADRID - MADRID",
+      "ubicacion_original": "",
+      "nivel": "20",
+      "complemento_especifico_publicado": "8.431,08",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Creación y despliegue de imágenes customizadas para la implementación de software - Configuración y administración de entornos de desarrollo y de producción Oracle Application Server (OAS) y Balanceo de carga (NLB) y Administración de sistemas y redes de comunicaciones: redes de área local y Wifi. - Apoyo en la preparación y seguimiento de expedientes de contratación en materia de Tecnologías de la Información. - Administración y soporte a usuarios en las diferentes aplicaciones de la AESF (EXMER, GEI, SIFER, SIRIPF, REF) - Administración de la solución de gestión documental Search Web de Pixelware - Manejo y configuración de Sistema de telepresencia CISCO SX20",
+      "perfil_formativo": "- Esquema Nacional de Seguridad - Seguridad de las Tecnologías de la Información y las Telecomunicaciones - Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales",
+      "meritos": "1) Experiencia en funciones similares a las que figuran en la descripción del puesto de trabajo.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2022/01/10/pdfs/BOE-A-2022-363.pdf#page=19",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "19"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 3,
+  "pdf_puestos_anadidos": 1
+}

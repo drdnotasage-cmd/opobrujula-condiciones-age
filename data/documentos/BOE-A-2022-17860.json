@@ -1,0 +1,19 @@
+{
+  "boe_id": "BOE-A-2022-17860",
+  "titulo": "Resolución de 14 de octubre de 2022, de la Subsecretaría, por la que se convoca concurso para la provisión de puestos de trabajo reservados a funcionarios del Cuerpo de Abogados del Estado.",
+  "fecha_publicacion": "2022-11-01",
+  "ministerio": "Ministerio de Justicia",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-17860",
+  "excluido_ambito": false,
+  "tablas": 2,
+  "tablas_reconocidas": 2,
+  "avisos": [
+    "Tabla 1: 21 filas con formato no reconocido",
+    "Tabla 2: 12 filas con formato no reconocido",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 6,
+  "pdf_puestos_anadidos": 0
+}

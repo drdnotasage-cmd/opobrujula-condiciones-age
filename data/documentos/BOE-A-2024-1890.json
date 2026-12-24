@@ -1,0 +1,22 @@
+{
+  "boe_id": "BOE-A-2024-1890",
+  "titulo": "Resolución de 22 de enero de 2024, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+  "fecha_publicacion": "2024-02-01",
+  "ministerio": "Ministerio de Trabajo y Economía Social",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-1890",
+  "excluido_ambito": false,
+  "tablas": 15,
+  "tablas_reconocidas": 15,
+  "avisos": [
+    "Tabla 14: 1 filas con formato no reconocido",
+    "Tabla 15: 1 filas con formato no reconocido",
+    "PDF página 13: posible anexo sin tabla compatible",
+    "PDF página 14: posible anexo sin tabla compatible",
+    "PDF página 33: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 21,
+  "pdf_puestos_anadidos": 0
+}

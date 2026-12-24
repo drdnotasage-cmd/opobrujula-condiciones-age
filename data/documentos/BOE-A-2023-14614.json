@@ -1,0 +1,22 @@
+{
+  "boe_id": "BOE-A-2023-14614",
+  "titulo": "Resolución de 7 de junio de 2023, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Unidad de Tramitación de Expedientes de Extranjería.",
+  "fecha_publicacion": "2023-06-20",
+  "ministerio": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14614",
+  "excluido_ambito": false,
+  "tablas": 1,
+  "tablas_reconocidas": 1,
+  "avisos": [
+    "Tabla 1: 4 filas con formato no reconocido",
+    "PDF página 19: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 1: 1 filas con formato no reconocido",
+    "PDF: Tabla 2: 1 filas con formato no reconocido",
+    "PDF: Tabla 3: 1 filas con formato no reconocido"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 3,
+  "pdf_puestos_anadidos": 0
+}

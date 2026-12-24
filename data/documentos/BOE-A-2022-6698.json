@@ -1,0 +1,20 @@
+{
+  "boe_id": "BOE-A-2022-6698",
+  "titulo": "Resolución de 8 de abril de 2022, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas.",
+  "fecha_publicacion": "2022-04-26",
+  "ministerio": "Ministerio de Ciencia e Innovación",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-6698",
+  "excluido_ambito": false,
+  "tablas": 2,
+  "tablas_reconocidas": 2,
+  "avisos": [
+    "Tabla 1: 1 filas con formato no reconocido",
+    "Tabla 2: 1 filas con formato no reconocido",
+    "PDF página 26: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 7,
+  "pdf_puestos_anadidos": 0
+}

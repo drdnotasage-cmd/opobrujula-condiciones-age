@@ -1,0 +1,20 @@
+{
+  "boe_id": "BOE-A-2022-4227",
+  "titulo": "Resolución de 4 de marzo de 2022, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de Gestión Sanitaria.",
+  "fecha_publicacion": "2022-03-17",
+  "ministerio": "Ministerio de Sanidad",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-4227",
+  "excluido_ambito": false,
+  "tablas": 1,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Tabla 1: cabecera no admitida ['codigo_rpt', None]",
+    "Sin tablas compatibles: revisar manualmente el PDF/anexo",
+    "PDF página 6: posible anexo sin tabla compatible",
+    "PDF sin tablas RPT compatibles: revisión manual"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 0,
+  "pdf_puestos_anadidos": 0
+}

@@ -1,0 +1,19 @@
+{
+  "boe_id": "BOE-A-2025-15949",
+  "titulo": "Orden PJC/825/2025, de 31 de julio, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Administración de Justicia en el ámbito territorial gestionado por el Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+  "fecha_publicacion": "2025-08-01",
+  "ministerio": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15949",
+  "excluido_ambito": false,
+  "tablas": 6,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Sin tablas compatibles: revisar manualmente el PDF/anexo",
+    "PDF sin páginas con encabezado de puesto, código y grupo detectable; puede carecer de código o requerir OCR",
+    "PDF sin tablas RPT compatibles: revisión manual"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 0,
+  "pdf_puestos_anadidos": 0
+}

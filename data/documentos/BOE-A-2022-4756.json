@@ -1,0 +1,51 @@
+{
+  "boe_id": "BOE-A-2022-4756",
+  "titulo": "Resolución de 16 de marzo de 2022, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2022-03-25",
+  "ministerio": "Ministerio de Derechos Sociales y Agenda 2030",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-4756",
+  "excluido_ambito": false,
+  "tablas": 1,
+  "tablas_reconocidas": 1,
+  "avisos": [
+    "Tabla 1: 1 filas con formato no reconocido",
+    "PDF página 33: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2022-4756",
+      "fecha_publicacion": "2022-03-25",
+      "ministerio_publicador": "Ministerio de Derechos Sociales y Agenda 2030",
+      "unidad_publicada": "DIV. DE TECNOL.DE LA INFORM.Y COMUNICAC.",
+      "orden": "35",
+      "plazas": "1",
+      "codigo_rpt": "5536159",
+      "denominacion": "ANALISTA DE SISTEMAS.",
+      "provincia": "",
+      "localidad": "MADRID-MADRID.",
+      "ubicacion_original": "",
+      "nivel": "22",
+      "complemento_especifico_publicado": "10.018,96",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Gestión de expedientes de contratación administrativa TIC, utilizando para ello las herramientas de gestión de la contratación (SSDV4 y Conecta). - Gestión de las licitaciones electrónicas a través de la Plataforma de Contratación del Sector Público, a través de Acuerdos Marco. - Gestión, seguimiento y cumplimiento de objetivos de proyectos TIC.",
+      "perfil_formativo": "- Ley de Contratos del Sector Público. - Programación con Lotus Script. - Plataforma de contratación.",
+      "meritos": "1) Experiencia en gestión de expedientes de contratación administrativa TIC y en la utilización de herramientas de gestión de la contratación (SSDV4 y Conecta). 2) Experiencia en la gestión, seguimiento y cumplimiento de objetivos de proyectos TIC. 3) Experiencia en la gestión de las licitaciones electrónicas a través de la Plataforma de Contratación del Sector Público, a través de Acuerdos Marco.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-4756",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "XML",
+      "pagina_pdf": ""
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 17,
+  "pdf_puestos_anadidos": 0
+}

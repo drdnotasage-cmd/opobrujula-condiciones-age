@@ -1,0 +1,51 @@
+{
+  "boe_id": "BOE-A-2026-25503",
+  "titulo": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Autoridad Independiente de Responsabilidad Fiscal, AAI, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2026-12-04",
+  "ministerio": "Ministerio de Hacienda",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25503",
+  "excluido_ambito": false,
+  "tablas": 3,
+  "tablas_reconocidas": 3,
+  "avisos": [
+    "Tabla 3: 1 filas con formato no reconocido",
+    "PDF página 23: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2026-25503",
+      "fecha_publicacion": "2026-12-04",
+      "ministerio_publicador": "Ministerio de Hacienda",
+      "unidad_publicada": "DIVISION JURIDICO-INSTITUCIONAL AREA GERENCIA",
+      "orden": "4",
+      "plazas": "1",
+      "codigo_rpt": "5886481",
+      "denominacion": "ANALISTA DE SISTEMAS",
+      "provincia": "MADRID",
+      "localidad": "MADRID",
+      "ubicacion_original": "- MADRID - MADRID",
+      "nivel": "22",
+      "complemento_especifico_publicado": "12.482,68",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Desarrollo y mantenimiento de aplicaciones, procesos automatizados y soluciones de gestión y explotación de datos para el análisis económico, presupuestario y fiscal. - Diseño e implementación de modelos estadísticos, econométricos y predictivos para la elaboración de estudios, previsiones, simulaciones y evaluación de políticas públicas. - Integración, transformación y análisis de datos procedentes de diversas fuentes, garantizando su calidad, consistencia y disponibilidad para la toma de decisiones. - Desarrollo de soluciones de analítica avanzada e inteligencia artificial, aplicando criterios de seguridad de la información, gobierno del dato y cumplimiento normativo.",
+      "perfil_formativo": "- Perfil TIC",
+      "meritos": "1. Experiencia en tareas similares a las de la Función 1 (máx: 2,00 pts.). 2. Experiencia en tareas similares a las de la Función 2 (máx: 2,00 pts.). 3. Experiencia en tareas similares a las de la Función 3 (máx: 2,00 pts.). 4. Experiencia en tareas similares a las de la Función 4 (máx: 2,00 pts.).",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "Descripción del puesto de trabajo: - Desarrollo y mantenimiento de aplicaciones, procesos automatizados y soluciones de gestión y explotación de datos para el análisis económico, presupuestario y fiscal. - Diseño e implementación de modelos estadísticos, econométricos y predictivos para la elaboración de estudios, previsiones, simulaciones y evaluación de políticas públicas. - Integración, transformación y análisis de datos procedentes de diversas fuentes, garantizando su calidad, consistencia y disponibilidad para la toma de decisiones. - Desarrollo de soluciones de analítica avanzada e inteligencia artificial, aplicando criterios de seguridad de la información, gobierno del dato y cumplimiento normativo. Perfil formativo/Cursos de formación: - Perfil TIC Méritos específicos: 1. Experiencia en tareas similares a las de la Función 1 (máx: 2,00 pts.). 2. Experiencia en tareas similares a las de la Función 2 (máx: 2,00 pts.). 3. Experiencia en tareas similares a las de la Función 3 (máx: 2,00 pts.). 4. Experiencia en tareas similares a las de la Función 4 (máx: 2,00 pts.).",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25503",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "XML",
+      "pagina_pdf": ""
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 4,
+  "pdf_puestos_anadidos": 0
+}

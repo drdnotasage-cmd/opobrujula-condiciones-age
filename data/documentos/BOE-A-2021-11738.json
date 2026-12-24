@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2021-11738",
+  "titulo": "Resolución de 7 de julio de 2021, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2021-07-14",
+  "ministerio": "Ministerio de Justicia",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-11738",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "PDF página 20: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2021-11738",
+      "fecha_publicacion": "2021-07-14",
+      "ministerio_publicador": "Ministerio de Justicia",
+      "unidad_publicada": "S. DE E. DE JUSTICIA D.G. COOPER. JUR. INTERN. Y DER. HUMANOS UNIDAD DE APOYO",
+      "orden": "15",
+      "plazas": "1",
+      "codigo_rpt": "1257719",
+      "denominacion": "TRADUCTOR / TRADUCTORA JURIDICO",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "22",
+      "complemento_especifico_publicado": "7.098,28",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "EX21",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "C10 E41",
+      "funciones": "- Traducción jurídica directa e inversa de francés e italiano de documentos jurídicos. - Experiencia en traducción directa e inversa al francés e italiano de comisiones rogatorias. - Supervisión de textos traducidos. - Atención de consultas telefónicas en italiano y francés.",
+      "perfil_formativo": "- Francés. - Técnicas asitidas por ordenador para la traducción. - Terminología para traductores e intérpretes.",
+      "meritos": "1) Experiencia en traducción directa e inversa de fráncés e italiano de documentos jurídicos. 2) Experiencia en traducción directa e inversa al francés e italiano de comisiones rogatorias. 3) Experiencia en la supervisión de textos traducidos. 4) Experiencia en atención de consultas telefónicas en italiano y francés. -",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2021/07/14/pdfs/BOE-A-2021-11738.pdf#page=19",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "19"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 4,
+  "pdf_puestos_anadidos": 1
+}

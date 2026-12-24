@@ -1,0 +1,49 @@
+{
+  "boe_id": "BOE-A-2021-11741",
+  "titulo": "Resolución de 8 de julio de 2021, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto de Turismo de España.",
+  "fecha_publicacion": "2021-07-14",
+  "ministerio": "Ministerio de Industria, Comercio y Turismo",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-11741",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2021-11741",
+      "fecha_publicacion": "2021-07-14",
+      "ministerio_publicador": "Ministerio de Industria, Comercio y Turismo",
+      "unidad_publicada": "INSTITUTO TURISMO ESPAÑA(TURESPAÑA),O.A. INSTITUTO TURISMO ESPAÑA(TURESPAÑA),O.A. S.G. DE MARKETING EXTERIOR DEL TURISMO",
+      "orden": "3",
+      "plazas": "1",
+      "codigo_rpt": "5290724",
+      "denominacion": "SECRETARIO / SECRETARIA DE SUBDIRECTOR GENERAL S.G. DE CONOCIMIENTO Y ESTUD. TURISTICOS",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "15",
+      "complemento_especifico_publicado": "6.645,66",
+      "subgrupos_admitidos": "C1 C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Generación, registro, control y distribución o archivo de documentos administrativos. - Actualización permanente de la agenda de la Subdirección General, así como recepción y control de llamadas telefónicas y el despacho de la correspondencia. - Organización de reuniones y eventos, reservas de sala y gestión de comisiones de servicio.",
+      "perfil_formativo": "- Excel - Power Point - Road",
+      "meritos": "1) Experiencia en funciones de secretaría: gestión de agenda, distribución y archivo de documentos, atención telefónica. 2) Experiencia en uso de aplicaciones informáticas: Word, Excel, Access, Power Point, internet. 3) Experiencia de trabajo en red y correo electrónico con Outlook Express.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2021/07/14/pdfs/BOE-A-2021-11741.pdf#page=16",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "16"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 2,
+  "pdf_puestos_anadidos": 1
+}

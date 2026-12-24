@@ -1,0 +1,23 @@
+{
+  "boe_id": "BOE-A-2023-9188",
+  "titulo": "Resolución de 29 de marzo de 2023, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de las Artes Escénicas y de la Música.",
+  "fecha_publicacion": "2023-04-14",
+  "ministerio": "Ministerio de Cultura y Deporte",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9188",
+  "excluido_ambito": false,
+  "tablas": 1,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Tabla 1: cabecera no admitida ['orden', 'plazas', 'codigo_rpt', None, None, 'nivel', 'complemento_especifico_publicado', 'subgrupos_admitidos', 'administracion', 'cuerpos_clave', 'titulacion', 'formacion_requerida', 'observaciones', 'funciones', 'perfil_formativo', 'meritos', None]",
+    "Sin tablas compatibles: revisar manualmente el PDF/anexo",
+    "PDF página 16: posible anexo sin tabla compatible",
+    "PDF página 17: posible anexo sin tabla compatible",
+    "PDF página 18: posible anexo sin tabla compatible",
+    "PDF página 19: posible anexo sin tabla compatible",
+    "PDF sin tablas RPT compatibles: revisión manual"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 0,
+  "pdf_puestos_anadidos": 0
+}

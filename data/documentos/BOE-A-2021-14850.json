@@ -1,0 +1,49 @@
+{
+  "boe_id": "BOE-A-2021-14850",
+  "titulo": "Resolución de 1 de septiembre de 2021, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Oficina Española de Patentes y Marcas, O.A.",
+  "fecha_publicacion": "2021-09-13",
+  "ministerio": "Ministerio de Industria, Comercio y Turismo",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-14850",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2021-14850",
+      "fecha_publicacion": "2021-09-13",
+      "ministerio_publicador": "Ministerio de Industria, Comercio y Turismo",
+      "unidad_publicada": "",
+      "orden": "6",
+      "plazas": "1",
+      "codigo_rpt": "2223594",
+      "denominacion": "JEFE / JEFA DE SECCION DE CONTRATACION DEPTO. DE PATENTES E INF. TECNOLOGICA",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "22",
+      "complemento_especifico_publicado": "5.007,94",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Tramitación de todo tipo de contratos: abiertos, simplificados, simplificados abreviados, menores, de contratación centralizada y cofinanciados. - Tramitación de documentos contables a través de la aplicación Sorolla 2. - Tareas asociadas a la publicación de contratos en la Plataforma de Contratación del Sector Publico.",
+      "perfil_formativo": "- Sorolla2. Gestión de expedientes. - Contratación. - Excel.",
+      "meritos": "1) Experiencia en la utilización de la Plataforma de Contratación del Sector Público. 2) Experiencia en la utilización de la aplicación Sorolla 2. 3) Experiencia en la tramitación de expedientes de contratación",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2021/09/13/pdfs/BOE-A-2021-14850.pdf#page=18",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "18"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 6,
+  "pdf_puestos_anadidos": 1
+}

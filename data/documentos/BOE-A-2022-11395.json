@@ -1,0 +1,49 @@
+{
+  "boe_id": "BOE-A-2022-11395",
+  "titulo": "Resolución de 4 de julio de 2022, de la Subdirección Gerencia del Museo Nacional Centro de Arte Reina Sofía, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2022-07-09",
+  "ministerio": "Ministerio de Cultura y Deporte",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-11395",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2022-11395",
+      "fecha_publicacion": "2022-07-09",
+      "ministerio_publicador": "Ministerio de Cultura y Deporte",
+      "unidad_publicada": "MUSEO NAL. CENTRO DE ARTE REINA SOFIA MUSEO NAL. CENTRO DE ARTE REINA SOFIA SUBDIRECCION ARTISTICA",
+      "orden": "2",
+      "plazas": "1",
+      "codigo_rpt": "3574746",
+      "denominacion": "SECRETARIO / SECRETARIA DE SUBDIRECTOR GENERAL SUBDIRECCION DE GERENCIA",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "15",
+      "complemento_especifico_publicado": "6.778,52",
+      "subgrupos_admitidos": "C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "C06",
+      "funciones": "- Organización de reuniones presenciales y en línea. - Organización de agenda y atención de visitas. - Atención telefónica. - Realización de cartas, oficios y notas internas. - Redacción de síntesis de reuniones. - Tramitación de comisiones de servicio y manejo de la aplicación de programa de previsión de gastos - Tramitación facturas caja fija, inicios de expedientes. - Preparación de viajes. - Manejo de gamo, aplicación del parque móvil para solicitud de coches. - Registro entrada y salida de correspondencia, manejo de la aplicación de registro geiser. - Control de entrada y salida de los expedientes judiciales.",
+      "perfil_formativo": "- Aplicación Informática Geiser - Gestión de Archivos - Redacción y Estilo del Lenguaje Administrativo",
+      "meritos": "1) Preparación de Ordenes del día de reuniones y Elaboración de Actas de las citadas reuniones 2) Tramitación de Comisiones de servicios, dietas. 3) Experiencia en tramitación administrativa, atención teléfonica y recepción de visistas.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2022/07/09/pdfs/BOE-A-2022-11395.pdf#page=16",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "16"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 2,
+  "pdf_puestos_anadidos": 1
+}

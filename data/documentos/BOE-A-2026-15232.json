@@ -1,0 +1,24 @@
+{
+  "boe_id": "BOE-A-2026-15232",
+  "titulo": "Resolución de 3 de julio de 2026, de la Subsecretaría, por la que se convoca concurso para la provisión de puestos de trabajo en el Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+  "fecha_publicacion": "2026-07-13",
+  "ministerio": "Ministerio de Trabajo y Economía Social",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15232",
+  "excluido_ambito": false,
+  "tablas": 2,
+  "tablas_reconocidas": 2,
+  "avisos": [
+    "Tabla 1: 9 filas con formato no reconocido",
+    "Tabla 2: 3 filas con formato no reconocido",
+    "PDF página 12: posible anexo sin tabla compatible",
+    "PDF página 32: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 14: 6 filas con formato no reconocido",
+    "PDF: Tabla 15: 2 filas con formato no reconocido",
+    "PDF: Tabla 19: 2 filas con formato no reconocido"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 19,
+  "pdf_puestos_anadidos": 0
+}
