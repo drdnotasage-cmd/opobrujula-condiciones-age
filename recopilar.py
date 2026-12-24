@@ -17,11 +17,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://www.boe.es'
 START = '2020-01-01'
+VERSION_EXTRACTOR = 2
 FIELDS = ['boe_id','fecha_publicacion','ministerio_publicador','unidad_publicada','orden','plazas',
           'codigo_rpt','denominacion','provincia','localidad','ubicacion_original','nivel',
           'complemento_especifico_publicado','subgrupos_admitidos','administracion','cuerpos_clave',
           'titulacion','formacion_requerida','observaciones','funciones','perfil_formativo','meritos',
-          'atencion_publico','evidencia_atencion','informacion_original','url_fuente','alcance']
+          'atencion_publico','evidencia_atencion','informacion_original','url_fuente','alcance','metodo_extraccion','pagina_pdf']
 def clean(v):
     return ' '.join((v or '').split())
 def norm(v):
@@ -88,7 +89,7 @@ def header_key(h):
     if 'cuerpo' in s: return 'cuerpos_clave'
     if 'tit' in s: return 'titulacion'
     if 'form' in s: return 'formacion_requerida'
-    if 'observ' in s: return 'observaciones'
+    if 'observ' in compact: return 'observaciones'
     return None
 
 def split_info(s):
@@ -112,7 +113,7 @@ def parse_document(raw,expected_id):
     date=node(meta,'fecha_publicacion')
     if re.fullmatch(r'\d{8}',date): date=dt.datetime.strptime(date,'%Y%m%d').date().isoformat()
     # Exclusiones expresas de administraciones ajenas al ámbito funcional.
-    outside=bool(re.search(r'comunidad autonoma|ayuntamiento|diputacion|universidad|cortes generales|tribunal constitucional|consejo general del poder judicial|junta electoral|administracion local',norm(dept)))
+    outside=bool(re.search(r'^(comunidad autonoma|ayuntamiento|diputacion|universidad\b|cortes generales|tribunal constitucional|consejo general del poder judicial|junta electoral|administracion local)',norm(dept)))
     records=[]; warnings=[]; total_tables=0; recognized=0
     if not outside:
         for i,table in enumerate(root.iter('table'),1):
@@ -161,24 +162,142 @@ def parse_document(raw,expected_id):
                 rec={k:'' for k in FIELDS};rec.update(vals);rec.update(details)
                 rec.update(boe_id=expected_id,fecha_publicacion=date,ministerio_publicador=dept,unidad_publicada=' | '.join(x for x in (unit,section) if x),
                            atencion_publico=atend or 'No consta',evidencia_atencion=evidence,
-                           url_fuente=f'{BASE}/diario_boe/txt.php?id={expected_id}',
+                           url_fuente=(node(meta,'url_pdf')+'#page='+table.get('pagina_pdf') if table.get('pagina_pdf') else f'{BASE}/diario_boe/txt.php?id={expected_id}'),
+                           metodo_extraccion='PDF textual' if table.get('pagina_pdf') else 'XML',pagina_pdf=table.get('pagina_pdf',''),
                            alcance='Subgrupos admitidos; cuerpo y condiciones actuales no confirmados')
                 records.append(rec)
             if skipped: warnings.append(f'Tabla {i}: {skipped} filas con formato no reconocido')
     if not recognized and not outside: warnings.append('Sin tablas compatibles: revisar manualmente el PDF/anexo')
     return dict(boe_id=expected_id,titulo=title,fecha_publicacion=date,ministerio=dept,
                 url=f'{BASE}/diario_boe/txt.php?id={expected_id}',excluido_ambito=outside,
-                tablas=total_tables,tablas_reconocidas=recognized,avisos=warnings,puestos=records)
+                tablas=total_tables,tablas_reconocidas=recognized,avisos=warnings,puestos=records,version_extractor=VERSION_EXTRACTOR)
 
-def obtain_doc(id,data):
+def pdf_to_xml(xml_raw,pdf_raw):
+    """Convierte únicamente tablas PDF con encabezados RPT y grupos reconocidos.
+    No OCR ni inferencia de celdas. Las páginas no compatibles se enumeran aparte.
+    """
+    import fitz
+    root=ET.fromstring(xml_raw)
+    # Construir copia separada para que las tablas originales no se dupliquen.
+    synthetic=ET.Element('documento')
+    synthetic.append(root.find('metadatos'))
+    body=ET.SubElement(synthetic,'texto')
+    review=[]
+    candidate_count=0
+    with fitz.open(stream=pdf_raw,filetype='pdf') as doc:
+        for i,page in enumerate(doc):
+            # Solo páginas cuyo contenido textual indique una tabla de puestos.
+            page_text=norm(page.get_text())
+            if not ('puesto' in page_text and ('codigo' in page_text or 'rpt' in page_text) and ('grupo' in page_text or 'gr/sb' in page_text or 'gr/ sb' in page_text)):
+                continue
+            candidate_count+=1
+            dirs=[]
+            for b in page.get_text('dict')['blocks']:
+                for line in b.get('lines',[]):
+                    line_text=' '.join(span['text'] for span in line['spans'])
+                    if 'codigo' in norm(line_text) or 'denominacion' in norm(line_text):
+                        dirs.append(tuple(round(v) for v in line['dir']))
+            rot=270 if dirs.count((0,-1))>dirs.count((0,1)) and dirs.count((0,-1))>dirs.count((1,0)) else 90 if dirs.count((0,1))>dirs.count((1,0)) else 0
+            holder=None
+            try:
+                if rot:
+                    holder=fitz.open()
+                    rect=page.rect
+                    normalized=holder.new_page(width=rect.height,height=rect.width)
+                    normalized.show_pdf_page(normalized.rect,doc,i,rotate=rot)
+                else: normalized=page
+                tables=normalized.find_tables().tables
+                matched=False
+                for tab in tables:
+                    rows=tab.extract()
+                    header_at=None
+                    for j,row in enumerate(rows[:5]):
+                        keys=[header_key(x or '') for x in row]
+                        if {'codigo_rpt','denominacion','subgrupos_admitidos'}.issubset(keys) and len([k for k in keys if k])==len(set(k for k in keys if k)):
+                            header_at=j;break
+                    if header_at is None:continue
+                    matched=True
+                    header=rows[header_at]
+                    table=ET.SubElement(body,'table',{'pagina_pdf':str(i+1)})
+                    head=ET.SubElement(ET.SubElement(table,'thead'),'tr')
+                    for val in header:ET.SubElement(head,'th').text=val or ''
+                    tb=ET.SubElement(table,'tbody')
+                    for row in rows[header_at+1:]:
+                        # Leyendas y notas fusionadas no son puestos.
+                        nonempty=[x for x in row if x and x.strip()]
+                        if len(nonempty)<=1 and not (len(row)==len(header) and row[keys.index('denominacion')]):continue
+                        if len(row)!=len(header):
+                            review.append(f'PDF página {i+1}: fila de tamaño irregular')
+                            continue
+                        entry=ET.SubElement(tb,'tr')
+                        for val in row:
+                            cell=ET.SubElement(entry,'td')
+                            for line in (val or '').splitlines():ET.SubElement(cell,'p').text=line
+                if not matched:review.append(f'PDF página {i+1}: posible anexo sin tabla compatible')
+            except Exception as e:
+                review.append(f'PDF página {i+1}: error de extracción {e}')
+            finally:
+                if holder is not None:holder.close()
+    if not candidate_count:review.append('PDF sin páginas con encabezado de puesto, código y grupo detectable; puede carecer de código o requerir OCR')
+    return ET.tostring(synthetic,encoding='utf-8'),review
+
+def parse_with_pdf(raw,id,pdf_raw=None):
+    doc=parse_document(raw,id)
+    if doc['excluido_ambito'] or (doc['tablas_reconocidas'] and not doc['avisos']):
+        return doc
+    meta=ET.fromstring(raw).find('metadatos')
+    url=node(meta,'url_pdf')
+    if not url.startswith(('https://www.boe.es/','https://boe.es/')):
+        doc['avisos'].append('Enlace PDF oficial no disponible')
+        return doc
+    try:
+        extra_xml,review=pdf_to_xml(raw,pdf_raw if pdf_raw is not None else fetch(url))
+        extra=parse_document(extra_xml,id)
+        # XML tiene prioridad. Evitar duplicados de una misma fila del mismo concurso.
+        # Un código RPT debería ser único por concurso; evitar doble fuente incluso con orden faltante.
+        seen={r['codigo_rpt'] for r in doc['puestos']}
+        added=[]
+        for r in extra['puestos']:
+            if r['codigo_rpt'] not in seen:
+                added.append(r);seen.add(r['codigo_rpt'])
+        doc['puestos'].extend(added)
+        doc['pdf_tablas_reconocidas']=extra['tablas_reconocidas']
+        doc['pdf_puestos_anadidos']=len(added)
+        doc['avisos'].extend(review)
+        # El aviso de falta de XML deja de ser un error cuando existe extracción PDF,
+        # pero la revisión de cobertura se mantiene explícita.
+        if extra['tablas_reconocidas']:
+            doc['avisos']=[v for v in doc['avisos'] if not v.startswith('Sin tablas compatibles')]
+            doc['avisos'].append('Extracción PDF textual: comprobar cobertura y filas frente al anexo original')
+        else:
+            doc['avisos'].append('PDF sin tablas RPT compatibles: revisión manual')
+        doc['avisos'].extend('PDF: '+x for x in extra['avisos'] if not x.startswith('Sin tablas compatibles'))
+    except Exception as e:
+        doc['avisos'].append(f'PDF pendiente/error: {e}')
+        doc['pdf_pendiente']=True
+    return doc
+
+def obtain_doc(id,data,force=False):
     if not re.fullmatch(r'BOE-A-\d{4}-\d+',id): raise ValueError('Identificador inválido')
     p=data/'documentos'/f'{id}.json'
-    if p.exists(): return load(p,{})
+    if p.exists() and not force: return load(p,{})
     raw=fetch(f'{BASE}/diario_boe/xml.php?id={id}')
-    doc=parse_document(raw,id)
+    doc=parse_with_pdf(raw,id)
     atomic(p,doc)
-    print(f'{id}: {len(doc["puestos"])} puestos; {len(doc["avisos"])} avisos',flush=True)
+    print(f'{id}: {len(doc["puestos"])} puestos ({doc.get("pdf_puestos_anadidos",0)} PDF); {len(doc["avisos"])} avisos',flush=True)
     return doc
+
+def reprocess(data,limit):
+    paths=sorted((data/'documentos').glob('BOE-A-*.json'))
+    candidates=[]
+    for p in paths:
+        d=load(p,{})
+        if d.get('version_extractor',1)<VERSION_EXTRACTOR or d.get('pdf_pendiente'):
+            candidates.append(p)
+    for p in candidates[:limit]:
+        try:obtain_doc(p.stem,data,force=True)
+        except Exception as e: print(f'{p.stem}: ERROR al reprocesar, se conserva versión anterior: {e}',file=sys.stderr,flush=True)
+    print(f'Reprocesados intentados: {min(len(candidates),limit)} / {len(candidates)} pendientes de versión o PDF',flush=True)
 
 def day_range(a,b):
     while a<=b:
@@ -207,14 +326,17 @@ def export(data,out):
             w.writeheader();w.writerows(rows)
     write('puestos_historico.csv',FIELDS,rows)
     # No se fusionan códigos ni se descartan históricos.
-    write('documentos.csv',['boe_id','fecha_publicacion','ministerio','titulo','url','tablas','tablas_reconocidas','excluido_ambito','numero_puestos','avisos'],
+    write('documentos.csv',['boe_id','fecha_publicacion','ministerio','titulo','url','tablas','tablas_reconocidas','excluido_ambito','numero_puestos','pdf_tablas_reconocidas','pdf_puestos_anadidos','version_extractor','avisos'],
           [dict(d,numero_puestos=len(d['puestos']),avisos=' | '.join(d['avisos'])) for d in docs])
     write('revision_manual.csv',['boe_id','url','avisos'],[dict(d,avisos=' | '.join(d['avisos'])) for d in docs if d['avisos']])
     status=load(data/'estado.json',{})
     atomic(out/'resumen.json',{'documentos':len(docs),'filas_historicas':len(rows),'codigos_distintos':len(set(r['codigo_rpt'] for r in rows)),
                                'dias_ok':sum(v['estado']=='ok' for v in status.values()),
                                'domingos_sin_sumario':sum(v['estado']=='sin_sumario_404_domingo' for v in status.values()),
-                               'dias_error':sum(v['estado']=='error' for v in status.values())})
+                               'dias_error':sum(v['estado']=='error' for v in status.values()),
+                               'filas_pdf':sum(r.get('metodo_extraccion')=='PDF textual' for r in rows),
+                               'documentos_con_avisos':sum(bool(d['avisos']) for d in docs),
+                               'pendientes_reprocesar':sum(d.get('version_extractor',1)<VERSION_EXTRACTOR or bool(d.get('pdf_pendiente')) for d in docs)})
     print(f'Exportación: {len(docs)} documentos, {len(rows)} filas, {len(set(r["codigo_rpt"] for r in rows))} códigos',flush=True)
 
 def main():
@@ -222,13 +344,18 @@ def main():
     p.add_argument('--desde',default=START);p.add_argument('--hasta')
     p.add_argument('--lote',type=int,default=30);p.add_argument('--recientes',type=int,default=7)
     p.add_argument('--documento',action='append',default=[])
+    p.add_argument('--reprocesar-lote',type=int,default=60)
+    p.add_argument('--solo-reprocesar',action='store_true')
     p.add_argument('--solo-exportar',action='store_true');p.add_argument('--revisar-dia',action='append',default=[])
     p.add_argument('--data',type=Path,default=ROOT/'data');p.add_argument('--out',type=Path,default=ROOT/'salida')
     args=p.parse_args()
     args.data.mkdir(parents=True,exist_ok=True)
     if args.documento:
-        for id in args.documento: obtain_doc(id,args.data)
+        for id in args.documento: obtain_doc(id,args.data,force=True)
+    elif args.solo_reprocesar:
+        reprocess(args.data,args.reprocesar_lote)
     elif not args.solo_exportar:
+        reprocess(args.data,args.reprocesar_lote)
         today=dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
         end=min(dt.date.fromisoformat(args.hasta) if args.hasta else today-dt.timedelta(days=1),today-dt.timedelta(days=1))
         start=dt.date.fromisoformat(args.desde)
