@@ -1,0 +1,53 @@
+{
+  "boe_id": "BOE-A-2020-13855",
+  "titulo": "Resolución de 26 de octubre de 2020, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo, en el Instituto de Turismo de España.",
+  "fecha_publicacion": "2020-11-09",
+  "ministerio": "Ministerio de Industria, Comercio y Turismo",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-13855",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 1: 1 filas con formato no reconocido",
+    "PDF: Tabla 2: 1 filas con formato no reconocido",
+    "PDF: Tabla 3: 1 filas con formato no reconocido",
+    "PDF: Tabla 5: 1 filas con formato no reconocido"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2020-13855",
+      "fecha_publicacion": "2020-11-09",
+      "ministerio_publicador": "Ministerio de Industria, Comercio y Turismo",
+      "unidad_publicada": "",
+      "orden": "24",
+      "plazas": "1",
+      "codigo_rpt": "1705104",
+      "denominacion": "JEFE / JEFA DE NEGOCIADO N14",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "14",
+      "complemento_especifico_publicado": "3.382,82",
+      "subgrupos_admitidos": "C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Tramitación administrativa de expedientes, seguimiento y archivo",
+      "perfil_formativo": "- Word - Excel",
+      "meritos": "1) Experiencia en tramitación de expedientes administrativos 2) Experiencia en utilización de herramientas informáticas a nivel de usuario",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2020/11/09/pdfs/BOE-A-2020-13855.pdf#page=19",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "19"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 5,
+  "pdf_puestos_anadidos": 1
+}

@@ -1,0 +1,49 @@
+{
+  "boe_id": "BOE-A-2020-6536",
+  "titulo": "Resolución de 15 de junio de 2020, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+  "fecha_publicacion": "2020-06-22",
+  "ministerio": "Ministerio de Cultura y Deporte",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-6536",
+  "excluido_ambito": false,
+  "tablas": 0,
+  "tablas_reconocidas": 0,
+  "avisos": [
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
+  ],
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2020-6536",
+      "fecha_publicacion": "2020-06-22",
+      "ministerio_publicador": "Ministerio de Cultura y Deporte",
+      "unidad_publicada": "",
+      "orden": "53",
+      "plazas": "1",
+      "codigo_rpt": "2314742",
+      "denominacion": "CAJERO / CAJERA PAGADOR",
+      "provincia": "TOLEDO -",
+      "localidad": "TOLEDO",
+      "ubicacion_original": "TOLEDO - TOLEDO",
+      "nivel": "16",
+      "complemento_especifico_publicado": "4.246,34",
+      "subgrupos_admitidos": "C1 C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Control y seguimiento de los ingresos por precios públicos y de las transferencias a realizar al Tesoro Público. - Tramitación y control de pagos a través del sistema de anticipos de Caja fija. Rendición de cuentas y reposición de fondos. - Elaboración y tramitación de documentos contables de ejecución de gastos públicos a través de Caja fija y gestión de la cuenta bancaria de anticipos de Caja fija. - Apoyo en la gestión económico-administrativa del Archivo.",
+      "perfil_formativo": "- Sorolla. - Pagos a justificar. - Anticipos de Caja fija.",
+      "meritos": "1) Experiencia en puestos de trabajo de gestión económica. 2) Experiencia en gestión de Anticipos de Caja Fija. 3) Experiencia en tramitación y ejecución de gastos públicos 4) Experiencia en control y seguimiento de ingresos y precios públicos.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2020/06/22/pdfs/BOE-A-2020-6536.pdf#page=25",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "25"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 11,
+  "pdf_puestos_anadidos": 1
+}
