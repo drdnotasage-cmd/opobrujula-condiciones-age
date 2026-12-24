@@ -266,5 +266,365 @@
   "2020-02-29": {
     "estado": "ok",
     "documentos": 0
+  },
+  "2020-03-01": {
+    "estado": "sin_sumario_404_domingo",
+    "documentos": 0
+  },
+  "2020-03-02": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-03": {
+    "estado": "ok",
+    "documentos": 2
+  },
+  "2020-03-04": {
+    "estado": "ok",
+    "documentos": 1
+  },
+  "2020-03-05": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-06": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-07": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-08": {
+    "estado": "sin_sumario_404_domingo",
+    "documentos": 0
+  },
+  "2020-03-09": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-10": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-11": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-12": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-13": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-14": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-15": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-16": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-17": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-18": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-19": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-20": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-21": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-22": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-23": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-24": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-25": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-26": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-27": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-28": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-29": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-30": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-03-31": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-01": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-02": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-03": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-04": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-05": {
+    "estado": "sin_sumario_404_domingo",
+    "documentos": 0
+  },
+  "2020-04-06": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-07": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-08": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-09": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-10": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-11": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-12": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-13": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-14": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-15": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-16": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-17": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-18": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-19": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-20": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-21": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-22": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-23": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-24": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-25": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-26": {
+    "estado": "sin_sumario_404_domingo",
+    "documentos": 0
+  },
+  "2020-04-27": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-28": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-29": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-04-30": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-01": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-02": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-03": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-04": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-05": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-06": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-07": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-08": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-09": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-10": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-11": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-12": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-13": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-14": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-15": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-16": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-17": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-18": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-19": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-20": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-21": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-22": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-23": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-24": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-25": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-26": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-27": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-28": {
+    "estado": "ok",
+    "documentos": 0
+  },
+  "2020-05-29": {
+    "estado": "ok",
+    "documentos": 2
   }
 }
