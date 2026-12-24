@@ -8,7 +8,11 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [
-    "Sin tablas compatibles: revisar manualmente el PDF/anexo"
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 12: 1 filas con formato no reconocido"
   ],
-  "puestos": []
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 12,
+  "pdf_puestos_anadidos": 0
 }

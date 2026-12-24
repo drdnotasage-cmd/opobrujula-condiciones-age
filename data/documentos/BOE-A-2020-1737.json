@@ -8,7 +8,11 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [
-    "Sin tablas compatibles: revisar manualmente el PDF/anexo"
+    "PDF página 16: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
   ],
-  "puestos": []
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 2,
+  "pdf_puestos_anadidos": 0
 }

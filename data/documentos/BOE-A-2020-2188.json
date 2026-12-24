@@ -8,5 +8,6 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [],
-  "puestos": []
+  "puestos": [],
+  "version_extractor": 2
 }

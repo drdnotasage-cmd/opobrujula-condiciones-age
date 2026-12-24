@@ -8,7 +8,45 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [
-    "Sin tablas compatibles: revisar manualmente el PDF/anexo"
+    "PDF página 2: posible anexo sin tabla compatible",
+    "PDF página 41: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 37: 2 filas con formato no reconocido"
   ],
-  "puestos": []
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2020-1861",
+      "fecha_publicacion": "2020-02-07",
+      "ministerio_publicador": "Ministerio de Transportes, Movilidad y Agenda Urbana",
+      "unidad_publicada": "S.G. DE COORDINACION Y GESTION ADMTVA.",
+      "orden": "29",
+      "plazas": "1",
+      "codigo_rpt": "2297096",
+      "denominacion": "ANALISTA DE SISTEMAS SERVICIOS PERIFERICOS MARINA MERCANTE CAPITANIA MARITIMA DE A CORUÑA",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "22",
+      "complemento_especifico_publicado": "9.734,90",
+      "subgrupos_admitidos": "A2 C1",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Administración de sistemas operativos (Windows, Linux, etc.) - Gestión de copias de seguridad (backups) - Soporte a usuarios.",
+      "perfil_formativo": "- Administración de sistemas operativos (Windows, Linux, etc) - Directorio activo en Windows Server - Redes de comunicaciones.",
+      "meritos": "1) Experiencia en funciones similares a las que figuran en la descripción del puesto de trabajo.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2020/02/07/pdfs/BOE-A-2020-1861.pdf#page=19",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "19"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 37,
+  "pdf_puestos_anadidos": 1
 }

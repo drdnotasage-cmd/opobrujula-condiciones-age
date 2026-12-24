@@ -8,7 +8,23 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [
-    "Sin tablas compatibles: revisar manualmente el PDF/anexo"
+    "Sin tablas compatibles: revisar manualmente el PDF/anexo",
+    "PDF página 15: posible anexo sin tabla compatible",
+    "PDF página 16: posible anexo sin tabla compatible",
+    "PDF página 17: posible anexo sin tabla compatible",
+    "PDF página 18: posible anexo sin tabla compatible",
+    "PDF página 19: posible anexo sin tabla compatible",
+    "PDF página 20: posible anexo sin tabla compatible",
+    "PDF página 21: posible anexo sin tabla compatible",
+    "PDF página 22: posible anexo sin tabla compatible",
+    "PDF página 23: posible anexo sin tabla compatible",
+    "PDF página 24: posible anexo sin tabla compatible",
+    "PDF página 25: posible anexo sin tabla compatible",
+    "PDF página 26: posible anexo sin tabla compatible",
+    "PDF sin tablas RPT compatibles: revisión manual"
   ],
-  "puestos": []
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 0,
+  "pdf_puestos_anadidos": 0
 }

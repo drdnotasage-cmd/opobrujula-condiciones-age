@@ -4,9 +4,17 @@
   "fecha_publicacion": "2020-01-21",
   "ministerio": "Ministerio de Universidades",
   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-858",
-  "excluido_ambito": true,
-  "tablas": 0,
-  "tablas_reconocidas": 0,
-  "avisos": [],
-  "puestos": []
+  "excluido_ambito": false,
+  "tablas": 1,
+  "tablas_reconocidas": 1,
+  "avisos": [
+    "Tabla 1: 5 filas con formato no reconocido",
+    "PDF página 20: posible anexo sin tabla compatible",
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
+    "PDF: Tabla 1: 2 filas con formato no reconocido"
+  ],
+  "puestos": [],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 1,
+  "pdf_puestos_anadidos": 0
 }

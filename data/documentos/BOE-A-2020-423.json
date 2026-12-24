@@ -8,7 +8,42 @@
   "tablas": 0,
   "tablas_reconocidas": 0,
   "avisos": [
-    "Sin tablas compatibles: revisar manualmente el PDF/anexo"
+    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
   ],
-  "puestos": []
+  "puestos": [
+    {
+      "boe_id": "BOE-A-2020-423",
+      "fecha_publicacion": "2020-01-13",
+      "ministerio_publicador": "Ministerio de Industria, Comercio y Turismo",
+      "unidad_publicada": "DEPTO. DE PATENTES E INF. TECNOLOGICA",
+      "orden": "7",
+      "plazas": "",
+      "codigo_rpt": "3316203",
+      "denominacion": "SECRETARIO / SECRETARIA DE SUBDIRECTOR GENERAL",
+      "provincia": "MADRID -",
+      "localidad": "MADRID",
+      "ubicacion_original": "MADRID - MADRID",
+      "nivel": "16",
+      "complemento_especifico_publicado": "6.449,31",
+      "subgrupos_admitidos": "C1 C2",
+      "administracion": "AE",
+      "cuerpos_clave": "EX11",
+      "titulacion": "",
+      "formacion_requerida": "",
+      "observaciones": "",
+      "funciones": "- Gestión general de secretaría como: archivo y organización de la documentación, despacho de correspondencia, organización de viajes, reuniones y eventos, llamadas telefónicas y recepción de visitas. - Diseño y mantenimiento de documentación en los programas habituales, Word, Excel, Power Point, Adobe Acrobat, documentos PDF. - Disponibilidad horaria.",
+      "perfil_formativo": "- Curso de secretariado. - Ley de Protección de Datos. - Gestión de Archivos en la Administración Pública. - Propiedad Industrial.",
+      "meritos": "1) Desempeño de funciones similares a las descritas en el puesto. 2) Conocimientos de Propiedad Industrial. 3) Experiencia en utilización de herramientas informáticas/bases de datos.",
+      "atencion_publico": "No consta",
+      "evidencia_atencion": "",
+      "informacion_original": "",
+      "url_fuente": "https://www.boe.es/boe/dias/2020/01/13/pdfs/BOE-A-2020-423.pdf#page=24",
+      "alcance": "Subgrupos admitidos; cuerpo y condiciones actuales no confirmados",
+      "metodo_extraccion": "PDF textual",
+      "pagina_pdf": "24"
+    }
+  ],
+  "version_extractor": 2,
+  "pdf_tablas_reconocidas": 10,
+  "pdf_puestos_anadidos": 1
 }
