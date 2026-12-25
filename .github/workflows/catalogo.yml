@@ -1,0 +1,40 @@
+name: Publicar catálogo OpoBrújula
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Recopilar condiciones AGE - BOE", "Recopilar adjudicaciones AGE - BOE"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "20 8 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: recopilador-boe-age
+  cancel-in-progress: false
+jobs:
+  publicar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar y comprobar catálogo
+        run: python actualizar_catalogo.py
+      - name: Publicar solamente si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo_publicado/
+          if git diff --cached --quiet; then
+            echo "Catálogo sin cambios"
+          else
+            git commit -m "Actualizar catálogo público OpoBrújula"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
