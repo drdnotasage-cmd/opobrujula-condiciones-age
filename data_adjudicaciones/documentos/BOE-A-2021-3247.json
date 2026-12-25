@@ -1,0 +1,25 @@
+{
+  "boe_id": "BOE-A-2021-3247",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2021-03-02",
+  "ministerio_publicador": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-3247",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2021/03/02/pdfs/BOE-A-2021-3247.pdf",
+  "titulo": "Resolución de 23 de febrero de 2021, de la Subsecretaría, por la que se resuelve concurso general, convocado por Resolución de 28 de agosto de 2020.",
+  "tipo": "resolucion",
+  "anteriores": [],
+  "posteriores": [
+    {
+      "id": "BOE-A-2021-6157",
+      "texto": "SE MODIFICA , por Resolución de 7 de abril de 2021"
+    }
+  ],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
+  ],
+  "tablas_reconocidas": 0
+}

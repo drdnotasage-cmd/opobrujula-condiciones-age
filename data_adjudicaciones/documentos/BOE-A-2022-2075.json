@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2022-2075",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2022-02-09",
+  "ministerio_publicador": "Ministerio de Cultura y Deporte",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-2075",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2022/02/09/pdfs/BOE-A-2022-2075.pdf",
+  "titulo": "Resolución de 4 de febrero de 2022, de la Subdirección de Gerencia del Museo Nacional Centro de Arte Reina Sofía, por la que se resuelve el concurso específico, convocado por Resolución de 16 de noviembre de 2021.",
+  "tipo": "resolucion",
+  "anteriores": [],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [
+    {
+      "boe_id": "BOE-A-2022-2075",
+      "convocatoria_boe": "",
+      "fecha_publicacion": "2022-02-09",
+      "ministerio_publicador": "Ministerio de Cultura y Deporte",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-2075",
+      "orden": "1",
+      "codigo_rpt_destino": "",
+      "puesto_destino": "2817908 Jefe/Jefa de Servicio de Contabilidad y Presupuestos.",
+      "organismo_destino_literal": "",
+      "ubicacion_destino_literal": "Madrid.",
+      "nivel_destino": 26,
+      "subgrupos_admitidos": "A1/A2",
+      "codigo_rpt_cese": "",
+      "puesto_cese": "",
+      "organismo_cese_literal": "",
+      "ubicacion_cese_literal": "",
+      "nivel_cese": "",
+      "codigo_cuerpo": "",
+      "cuerpo_objetivo": "",
+      "subgrupo_adjudicatario": "",
+      "estado_publicado": "Desierta / sin adjudicar",
+      "relacion_puestos": "Sin comparar",
+      "variacion_nivel": "",
+      "clasificacion": "Sin adjudicatario identificado",
+      "fuente_cuerpo": "",
+      "metodo": "XML",
+      "tabla": 1,
+      "fila": 2
+    }
+  ],
+  "avisos": [
+    "Tabla 1 fila 1: no identificada"
+  ],
+  "tablas_reconocidas": 1
+}

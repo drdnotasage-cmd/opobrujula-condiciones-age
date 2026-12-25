@@ -4,14 +4,14 @@
   "fecha_publicacion": "2020-01-08",
   "ministerio_publicador": "Consejo General del Poder Judicial",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-232",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/01/08/pdfs/BOE-A-2020-232.pdf",
   "titulo": "Acuerdo de 19 de diciembre 2019, del Pleno del Consejo General del Poder Judicial, por el que se resuelve el concurso convocado por Acuerdo de 10 de octubre de 2019, de la Comisión Permanente, en el Servicio de Inspección.",
-  "tipo": "resolucion",
+  "tipo": "fuera_ambito",
   "anteriores": [],
   "posteriores": [],
   "ordenes_afectados": [],
   "filas": [],
-  "avisos": [
-    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
-  ],
+  "avisos": [],
   "tablas_reconocidas": 0
 }

@@ -4,6 +4,8 @@
   "fecha_publicacion": "2020-01-07",
   "ministerio_publicador": "Agencia Española de Protección de Datos",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-183",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/01/07/pdfs/BOE-A-2020-183.pdf",
   "titulo": "Resolución de 20 de diciembre de 2019, de la Agencia Española de Protección de Datos, por la que se resuelve el concurso específico, convocado por Resolución de 24 de octubre de 2019.",
   "tipo": "resolucion",
   "anteriores": [],
@@ -12,7 +14,8 @@
   "filas": [],
   "avisos": [
     "Tabla 1: estructura no reconocida",
-    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 2: cabeceras no reconocidas"
   ],
   "tablas_reconocidas": 0
 }

@@ -1,0 +1,32 @@
+{
+  "boe_id": "BOE-A-2023-26650",
+  "convocatoria_boe": "BOE-A-2023-19726",
+  "fecha_publicacion": "2023-12-29",
+  "ministerio_publicador": "Consejo de Seguridad Nuclear",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26650",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2023/12/29/pdfs/BOE-A-2023-26650.pdf",
+  "titulo": "Resolución de 27 de diciembre de 2023, del Consejo de Seguridad Nuclear, por la que se resuelve el concurso específico, convocado por Resolución de 11 de septiembre de 2023.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2023-19726",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 11 de septiembre de 2023"
+    }
+  ],
+  "posteriores": [
+    {
+      "id": "BOE-A-2024-222",
+      "texto": "SE CORRIGEN errores , por Resolución de 3 de enero de 2024"
+    }
+  ],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 2: cabeceras no reconocidas",
+    "PDF página 3: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

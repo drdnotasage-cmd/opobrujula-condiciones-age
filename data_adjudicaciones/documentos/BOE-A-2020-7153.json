@@ -1,0 +1,28 @@
+{
+  "boe_id": "BOE-A-2020-7153",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2020-07-03",
+  "ministerio_publicador": "Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-7153",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/07/03/pdfs/BOE-A-2020-7153.pdf",
+  "titulo": "Resolución de 24 de junio de 2020, de la Subsecretaría, por la que se resuelve el concurso específico, convocado por Resolución de 13 de noviembre de 2019, en el Instituto de la Mujer y para la Igualdad de Oportunidades.",
+  "tipo": "resolucion",
+  "anteriores": [],
+  "posteriores": [
+    {
+      "id": "BOE-A-2020-7602",
+      "texto": "SE CORRIGEN errores , por Resolución de 7 de julio de 2020"
+    }
+  ],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 2: cabeceras no reconocidas",
+    "PDF página 3: cabeceras no reconocidas",
+    "PDF página 4: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

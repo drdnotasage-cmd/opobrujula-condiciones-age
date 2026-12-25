@@ -1,0 +1,27 @@
+{
+  "boe_id": "BOE-A-2023-13603",
+  "convocatoria_boe": "BOE-A-2023-3394",
+  "fecha_publicacion": "2023-06-08",
+  "ministerio_publicador": "Consejo de Seguridad Nuclear",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13603",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2023/06/08/pdfs/BOE-A-2023-13603.pdf",
+  "titulo": "Resolución de 31 de mayo de 2023, del Consejo de Seguridad Nuclear, por la que se resuelve el concurso específico, convocado por Resolución de 31 de enero de 2023.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2023-3394",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 31 de enero de 2023"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 2: cabeceras no reconocidas",
+    "PDF página 3: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

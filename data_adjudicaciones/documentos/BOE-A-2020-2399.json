@@ -4,8 +4,10 @@
   "fecha_publicacion": "2020-02-19",
   "ministerio_publicador": "Ministerio de Justicia",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-2399",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/02/19/pdfs/BOE-A-2020-2399.pdf",
   "titulo": "Orden JUS/141/2020, de 24 de enero, por la que se resuelve el concurso de traslado entre funcionarios de los Cuerpos y Escalas de Gestión Procesal y Administrativa, Tramitación Procesal y Administrativa y Auxilio Judicial de la Administración de Justicia, convocado por Orden JUS/776/2019, de 25 de junio.",
-  "tipo": "resolucion",
+  "tipo": "fuera_ambito",
   "anteriores": [],
   "posteriores": [
     {
@@ -15,8 +17,6 @@
   ],
   "ordenes_afectados": [],
   "filas": [],
-  "avisos": [
-    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
-  ],
+  "avisos": [],
   "tablas_reconocidas": 0
 }

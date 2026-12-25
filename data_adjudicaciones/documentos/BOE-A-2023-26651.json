@@ -1,0 +1,28 @@
+{
+  "boe_id": "BOE-A-2023-26651",
+  "convocatoria_boe": "BOE-A-2023-18790",
+  "fecha_publicacion": "2023-12-29",
+  "ministerio_publicador": "Agencia Española de Protección de Datos",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-26651",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2023/12/29/pdfs/BOE-A-2023-26651.pdf",
+  "titulo": "Resolución de 22 de diciembre de 2023, de la Agencia Española de Protección de Datos, por la que se resuelve el concurso específico, convocado por Resolución de 21 de agosto de 2023.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2023-18790",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 21 de agosto de 2023"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Tabla 2: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 3: cabeceras no reconocidas",
+    "PDF página 4: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

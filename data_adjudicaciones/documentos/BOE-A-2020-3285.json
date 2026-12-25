@@ -4,6 +4,8 @@
   "fecha_publicacion": "2020-03-07",
   "ministerio_publicador": "Ministerio del Interior",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3285",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/03/07/pdfs/BOE-A-2020-3285.pdf",
   "titulo": "Corrección de errores de la Resolución de 26 de febrero de 2020, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 16 de octubre de 2019, en la Jefatura Central de Tráfico.",
   "tipo": "cambio",
   "anteriores": [
@@ -13,7 +15,17 @@
     }
   ],
   "posteriores": [],
-  "ordenes_afectados": [],
+  "ordenes_afectados": [
+    "140",
+    "148",
+    "212",
+    "221",
+    "225",
+    "233",
+    "285",
+    "388",
+    "65"
+  ],
   "filas": [],
   "avisos": [],
   "tablas_reconocidas": 0

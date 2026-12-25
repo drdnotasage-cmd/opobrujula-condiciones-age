@@ -4,14 +4,14 @@
   "fecha_publicacion": "2020-03-04",
   "ministerio_publicador": "Consejo General del Poder Judicial",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-3077",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/03/04/pdfs/BOE-A-2020-3077.pdf",
   "titulo": "Acuerdo de 30 de enero de 2020, del Pleno del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 24 de octubre de 2019, de la Comisión Permanente, en la Escuela Judicial.",
-  "tipo": "resolucion",
+  "tipo": "fuera_ambito",
   "anteriores": [],
   "posteriores": [],
   "ordenes_afectados": [],
   "filas": [],
-  "avisos": [
-    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
-  ],
+  "avisos": [],
   "tablas_reconocidas": 0
 }

@@ -1,0 +1,45 @@
+{
+  "boe_id": "BOE-A-2020-7600",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2020-07-10",
+  "ministerio_publicador": "Ministerio de Trabajo y Economía Social",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-7600",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2020/07/10/pdfs/BOE-A-2020-7600.pdf",
+  "titulo": "Resolución de 24 de junio de 2020, de la Subsecretaría, por la que se resuelve el concurso específico, convocado por Resolución de 3 de octubre de 2019, en el Servicio Público de Empleo Estatal.",
+  "tipo": "resolucion",
+  "anteriores": [],
+  "posteriores": [
+    {
+      "id": "BOE-A-2023-2983",
+      "texto": "SE MODIFICA en ejecución de sentencia, por Resolución de 26 de enero de 2023"
+    }
+  ],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 3: cabeceras no reconocidas",
+    "PDF página 4: cabeceras no reconocidas",
+    "PDF página 5: cabeceras no reconocidas",
+    "PDF página 6: cabeceras no reconocidas",
+    "PDF página 7: cabeceras no reconocidas",
+    "PDF página 8: cabeceras no reconocidas",
+    "PDF página 9: cabeceras no reconocidas",
+    "PDF página 10: cabeceras no reconocidas",
+    "PDF página 11: cabeceras no reconocidas",
+    "PDF página 12: cabeceras no reconocidas",
+    "PDF página 13: cabeceras no reconocidas",
+    "PDF página 14: cabeceras no reconocidas",
+    "PDF página 15: cabeceras no reconocidas",
+    "PDF página 16: cabeceras no reconocidas",
+    "PDF página 17: cabeceras no reconocidas",
+    "PDF página 18: cabeceras no reconocidas",
+    "PDF página 19: cabeceras no reconocidas",
+    "PDF página 20: cabeceras no reconocidas",
+    "PDF página 21: cabeceras no reconocidas",
+    "PDF página 22: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

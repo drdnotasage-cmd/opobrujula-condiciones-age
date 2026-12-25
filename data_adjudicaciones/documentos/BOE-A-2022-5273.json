@@ -1,0 +1,50 @@
+{
+  "boe_id": "BOE-A-2022-5273",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2022-04-02",
+  "ministerio_publicador": "Ministerio de Cultura y Deporte",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5273",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2022/04/02/pdfs/BOE-A-2022-5273.pdf",
+  "titulo": "Resolución de 29 de marzo de 2022, de la Subdirección Gerencia del Museo Nacional Centro de Arte Reina Sofía, por la que se resuelve el concurso específico, convocado por Resolución de 11 de febrero de 2022.",
+  "tipo": "resolucion",
+  "anteriores": [],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [
+    {
+      "boe_id": "BOE-A-2022-5273",
+      "convocatoria_boe": "",
+      "fecha_publicacion": "2022-04-02",
+      "ministerio_publicador": "Ministerio de Cultura y Deporte",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2022-5273",
+      "orden": "1",
+      "codigo_rpt_destino": "",
+      "puesto_destino": "2817908 JEFE/JEFA DE SERVICIO DE CONTABILIDAD Y PRESUPUESTO",
+      "organismo_destino_literal": "",
+      "ubicacion_destino_literal": "Madrid.",
+      "nivel_destino": 26,
+      "subgrupos_admitidos": "A1A2",
+      "codigo_rpt_cese": "",
+      "puesto_cese": "JEFE/JEFA DE SERVICIO DE CONTABILIDAD.",
+      "organismo_cese_literal": "SECRETARIA GENERAL ORG.EST.INSPEC.DE TRAB.Y SEG.SOCIAL O.A.",
+      "ubicacion_cese_literal": "Madrid.",
+      "nivel_cese": 26,
+      "codigo_cuerpo": "1610",
+      "cuerpo_objetivo": "",
+      "subgrupo_adjudicatario": "",
+      "estado_publicado": "Adjudicada",
+      "relacion_puestos": "RPT no comparable",
+      "variacion_nivel": 0,
+      "clasificacion": "Otro cuerpo o cuerpo no identificado",
+      "fuente_cuerpo": "Sufijo de cuerpo en NRP",
+      "metodo": "XML",
+      "tabla": 1,
+      "fila": 2
+    }
+  ],
+  "avisos": [
+    "Tabla 1 fila 1: no identificada"
+  ],
+  "tablas_reconocidas": 1
+}

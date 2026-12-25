@@ -4,8 +4,10 @@
   "fecha_publicacion": "2026-12-23",
   "ministerio_publicador": "Consejo General del Poder Judicial",
   "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26922",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-A-2026-26922.pdf",
   "titulo": "Acuerdo de 15 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se resuelve el concurso, convocado por Acuerdo de 15 de septiembre de 2026, en la Escuela Judicial.",
-  "tipo": "resolucion",
+  "tipo": "fuera_ambito",
   "anteriores": [
     {
       "id": "BOE-A-2026-19647",
@@ -15,8 +17,6 @@
   "posteriores": [],
   "ordenes_afectados": [],
   "filas": [],
-  "avisos": [
-    "Sin filas XML compatibles; anexo PDF u otro formato pendiente"
-  ],
+  "avisos": [],
   "tablas_reconocidas": 0
 }
