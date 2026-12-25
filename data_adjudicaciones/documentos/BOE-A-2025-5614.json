@@ -1,0 +1,26 @@
+{
+  "boe_id": "BOE-A-2025-5614",
+  "convocatoria_boe": "",
+  "fecha_publicacion": "2025-03-21",
+  "ministerio_publicador": "Ministerio de Trabajo y Economía Social",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-5614",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2025/03/21/pdfs/BOE-A-2025-5614.pdf",
+  "titulo": "Resolución de 17 de marzo de 2025, de la Subsecretaría, por la que se corrigen errores en la de 24 de febrero de 2025, por la que se resuelve el concurso general, convocado por Resolución de 3 de mayo de 2024, en el Servicio Público de Empleo Estatal.",
+  "tipo": "cambio",
+  "anteriores": [
+    {
+      "id": "BOE-A-2025-3973",
+      "texto": "CORRIGE errores en la Resolución de 24 de febrero de 2025"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [
+    "156",
+    "164",
+    "488"
+  ],
+  "filas": [],
+  "avisos": [],
+  "tablas_reconocidas": 0
+}

@@ -1,0 +1,56 @@
+{
+  "boe_id": "BOE-A-2024-3450",
+  "convocatoria_boe": "BOE-A-2023-24135",
+  "fecha_publicacion": "2024-02-23",
+  "ministerio_publicador": "Ministerio de Sanidad",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3450",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2024/02/23/pdfs/BOE-A-2024-3450.pdf",
+  "titulo": "Resolución de 15 de febrero de 2024, de la Subsecretaría, por la que se resuelve el concurso específico, convocado por Resolución de 17 de noviembre de 2023, en el Instituto Nacional de Gestión Sanitaria.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2023-24135",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 17 de noviembre de 2023"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [
+    {
+      "boe_id": "BOE-A-2024-3450",
+      "convocatoria_boe": "BOE-A-2023-24135",
+      "fecha_publicacion": "2024-02-23",
+      "ministerio_publicador": "Ministerio de Sanidad",
+      "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3450",
+      "orden": "I/1",
+      "codigo_rpt_destino": "1522937",
+      "puesto_destino": "LETRADO / LETRADA A (1522937).",
+      "organismo_destino_literal": "UNIDAD DE APOYO.",
+      "ubicacion_destino_literal": "MADRID.",
+      "nivel_destino": 26,
+      "subgrupos_admitidos": "A1",
+      "codigo_rpt_cese": "",
+      "puesto_cese": "",
+      "organismo_cese_literal": "",
+      "ubicacion_cese_literal": "",
+      "nivel_cese": "",
+      "codigo_cuerpo": "",
+      "cuerpo_objetivo": "",
+      "subgrupo_adjudicatario": "",
+      "estado_publicado": "Desierta / sin adjudicar",
+      "relacion_puestos": "Sin comparar",
+      "variacion_nivel": "",
+      "clasificacion": "Sin adjudicatario identificado",
+      "fuente_cuerpo": "",
+      "metodo": "XML",
+      "tabla": 1,
+      "fila": 3
+    }
+  ],
+  "avisos": [
+    "Tabla 1 fila 1: no identificada",
+    "Tabla 1 fila 2: no identificada"
+  ],
+  "tablas_reconocidas": 1
+}

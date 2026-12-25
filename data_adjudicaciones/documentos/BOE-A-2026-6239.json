@@ -1,0 +1,27 @@
+{
+  "boe_id": "BOE-A-2026-6239",
+  "convocatoria_boe": "BOE-A-2025-21068",
+  "fecha_publicacion": "2026-03-17",
+  "ministerio_publicador": "Consejo de Seguridad Nuclear",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-6239",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2026/03/17/pdfs/BOE-A-2026-6239.pdf",
+  "titulo": "Resolución de 9 de marzo de 2026, del Consejo de Seguridad Nuclear, por la que se resuelve el concurso específico, convocado por Resolución de 14 de octubre de 2025.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2025-21068",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 14 de octubre de 2025"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 2: cabeceras no reconocidas",
+    "PDF página 3: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

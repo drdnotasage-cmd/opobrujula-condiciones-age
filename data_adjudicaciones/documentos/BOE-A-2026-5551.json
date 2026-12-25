@@ -1,0 +1,26 @@
+{
+  "boe_id": "BOE-A-2026-5551",
+  "convocatoria_boe": "BOE-A-2025-26476",
+  "fecha_publicacion": "2026-03-10",
+  "ministerio_publicador": "Ministerio de Educación, Formación Profesional y Deportes",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5551",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2026/03/10/pdfs/BOE-A-2026-5551.pdf",
+  "titulo": "Resolución de 26 de febrero de 2026, de la Dirección de la Agencia Estatal Comisión Española para la Lucha Antidopaje en el Deporte, por la que se resuelve el concurso específico, convocado por Resolución de 11 de diciembre de 2025.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2025-26476",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 11 de diciembre de 2025"
+    }
+  ],
+  "posteriores": [],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 3: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}

@@ -1,0 +1,35 @@
+{
+  "boe_id": "BOE-A-2026-10748",
+  "convocatoria_boe": "BOE-A-2025-22463",
+  "fecha_publicacion": "2026-05-19",
+  "ministerio_publicador": "Ministerio de Ciencia, Innovación y Universidades",
+  "url_fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-10748",
+  "version": 2,
+  "url_pdf": "https://www.boe.es/boe/dias/2026/05/19/pdfs/BOE-A-2026-10748.pdf",
+  "titulo": "Resolución de 7 de mayo de 2026, de la Subsecretaría, por la que se resuelve el concurso específico, convocado por Resolución de 28 de octubre de 2025, en el Instituto de Salud Carlos III.",
+  "tipo": "resolucion",
+  "anteriores": [
+    {
+      "id": "BOE-A-2025-22463",
+      "texto": "PUBLICA la resolución del concurso convocado por Resolución de 28 de octubre de 2025"
+    }
+  ],
+  "posteriores": [
+    {
+      "id": "BOE-A-2026-11786",
+      "texto": "SE CORRIGEN errores , por Resolución de 21 de mayo de 2026"
+    }
+  ],
+  "ordenes_afectados": [],
+  "filas": [],
+  "avisos": [
+    "Tabla 1: estructura no reconocida",
+    "Sin filas XML compatibles; anexo PDF u otro formato pendiente",
+    "PDF página 3: cabeceras no reconocidas",
+    "PDF página 4: cabeceras no reconocidas",
+    "PDF página 5: cabeceras no reconocidas",
+    "PDF página 6: cabeceras no reconocidas",
+    "PDF página 7: cabeceras no reconocidas"
+  ],
+  "tablas_reconocidas": 0
+}
