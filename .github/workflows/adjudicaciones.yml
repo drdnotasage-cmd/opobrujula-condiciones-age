@@ -1,0 +1,67 @@
+name: Recopilar adjudicaciones AGE - BOE
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: Días históricos por ejecución (continúa donde quedó)
+        type: number
+        default: 180
+      desde:
+        description: Fecha inicial AAAA-MM-DD
+        type: string
+        default: '2020-01-01'
+      documentos_prueba:
+        description: Opcional, IDs BOE separados por espacio (no recorre fechas)
+        type: string
+        default: ''
+  schedule:
+    - cron: '10 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: recopilador-boe-age
+  cancel-in-progress: false
+jobs:
+  adjudicaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar extractor
+        run: python -m unittest -v test_adjudicaciones
+      - name: Recopilar
+        env:
+          LOTE: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.lote) || '60' }}
+          DESDE: ${{ inputs.desde || '2020-01-01' }}
+          PRUEBA: ${{ inputs.documentos_prueba }}
+        run: |
+          if [ -n "$PRUEBA" ]; then
+            args=()
+            for id in $PRUEBA; do args+=(--documento "$id"); done
+            python recopilar_adjudicaciones.py "${args[@]}"
+          else
+            python recopilar_adjudicaciones.py --desde "$DESDE" --lote "$LOTE" --recientes 7 --limite-minutos 35
+          fi
+      - name: Guardar histórico independiente
+        if: always()
+        run: |
+          git config user.name "OpoBrujula Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -d data_adjudicaciones ]; then
+            git add data_adjudicaciones/
+            if ! git diff --cached --quiet; then
+              git commit -m "Actualizar histórico adjudicaciones BOE"
+              git pull --rebase
+              git push
+            fi
+          fi
+      - name: Descargar resultados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: datos-adjudicaciones-age
+          path: salida_adjudicaciones/
+          if-no-files-found: warn
