@@ -53,6 +53,22 @@ class Cases(unittest.TestCase):
             p=pathlib.Path(t);a.atomic(p/'data/documentos/BOE-A-2025-1.json',d);a.export(p/'data',p/'out')
             s=json.loads((p/'out/resumen_adjudicaciones.json').read_text())
             self.assertEqual(s['adjudicaciones_objetivo_en_estadistica'],0)
+    def test_cabeceras_antiguas(self):
+        h=['N.º ord.','Organismo','Denominación del puesto','Niv.','GR. SBGR.','Localidad Provincia','Organismo','Denominación del puesto','Niv.','Localidad Provincia','Apellidos y nombre','NRP','Cuerpo','GR. SBGR.']
+        g=[('Puesto adjudicado',6),('Puesto de cese',4),('Datos personales',4)]
+        r=['A/1','Org D','Jefatura de negociado (1234567)','18','C1C2','Madrid','Org O','Auxiliar (1234568)','14','Córdoba','PERSONA FICTICIA','1234','1146','C2']
+        d=a.parse(sample(h,g,[r]),'BOE-A-2025-1')
+        self.assertEqual(len(d['filas']),1);self.assertEqual(d['filas'][0]['cuerpo_objetivo'],'C2')
+    def test_merged_desierta(self):
+        raw=sample(self.headers,self.groups,[self.row])
+        root=ET.fromstring(raw);tr=root.find('.//tbody/tr')
+        for c in list(tr)[6:]:tr.remove(c)
+        ET.SubElement(tr,'td',colspan='7').text='DESIERTA.'
+        d=a.parse(ET.tostring(root),'BOE-A-2025-1')
+        self.assertEqual(d['filas'][0]['estado_publicado'],'Desierta / sin adjudicar')
+    def test_outside_scope(self):
+        self.assertTrue(a.outside_scope('Comunidad Autónoma de Andalucía','Concurso general'))
+        self.assertTrue(a.outside_scope('Ministerio de Justicia','Concurso del Cuerpo de Letrados de la Administración de Justicia'))
     def test_candidates(self):
         raw=b'<response><status><code>200</code></status><data><sumario><seccion codigo="2A"><item><identificador>BOE-A-2025-1</identificador><titulo>Se resuelve el concurso general</titulo></item></seccion><seccion codigo="2B"><item><identificador>BOE-A-2025-2</identificador><titulo>Se convoca el concurso general</titulo></item></seccion></sumario></data></response>'
         self.assertEqual(list(a.candidates(raw)),['BOE-A-2025-1'])
