@@ -17,7 +17,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://www.boe.es'
 START = '2020-01-01'
-VERSION_EXTRACTOR = 2
+VERSION_EXTRACTOR = 4
 FIELDS = ['boe_id','fecha_publicacion','ministerio_publicador','unidad_publicada','orden','plazas',
           'codigo_rpt','denominacion','provincia','localidad','ubicacion_original','nivel',
           'complemento_especifico_publicado','subgrupos_admitidos','administracion','cuerpos_clave',
@@ -71,17 +71,18 @@ def summary_candidates(raw):
 
 def header_key(h):
     s=norm(h); compact=re.sub(r'[^a-z0-9]','',s)
-    if 'codigo' in s and ('puesto' in s or 'rpt' in s): return 'codigo_rpt'
-    if 'denominacion' in s or compact in ('puesto','puestodetrabajo'): return 'denominacion'
+    if ('codigo' in s and ('puesto' in s or 'rpt' in s)) or compact in ('codpuesto','codigopto','codpto','codrpt','rpt','codigo'): return 'codigo_rpt'
+    if 'denominacion' in s or compact in ('puesto','puestodetrabajo','denompuesto','denomptodetrabajo'): return 'denominacion'
     if 'provincia' in s and 'localidad' in s: return 'ubicacion_original'
     if compact=='provincia': return 'provincia'
     if compact=='localidad': return 'localidad'
     if 'nivel' in s or compact in ('nvcd','ncd','cd','nivcd','nvelcd','nv'): return 'nivel'
+    if ('funcion' in s or 'descripcion' in s) and ('merito' in s or 'curso' in s): return 'informacion_original'
     if 'meritos' in s: return 'meritos'
     if 'especifico' in s or compact in ('ce','cespecifico'): return 'complemento_especifico_publicado'
-    if 'subgrupo' in s or 'grupo' in s or compact in ('grsb','gr','g','sb','grup'): return 'subgrupos_admitidos'
-    if 'informacion relacionada' in s: return 'informacion_original'
-    if 'descripcion' in s or compact in ('funciones','funcionesdelpuesto','tareas'): return 'funciones'
+    if 'subgrupo' in s or 'grupo' in s or compact in ('grsb','gr','g','sb','grup','subgpo','subg','subgr','subgrup'): return 'subgrupos_admitidos'
+    if 'informacion relacionada' in s or ('funcion' in s and ('merito' in s or 'curso' in s)): return 'informacion_original'
+    if 'descripcion' in s or compact in ('funciones','funcionesdelpuesto','tareas','funcionesycometidos','cometidos','principalesfunciones','funcionesprincipales'): return 'funciones'
     if 'cursos de formacion' in s or 'perfil formativo' in s: return 'perfil_formativo'
     if 'orden' in s: return 'orden'
     if 'plaza' in s: return 'plazas'
@@ -134,6 +135,12 @@ def parse_document(raw,expected_id):
             for row in table.iter('tr'):
                 cells=[c for c in row if c.tag=='td']
                 if not cells or row.get('class')=='no_repetir': continue
+                if len(cells)==1 and cells[0].get('colspan')==str(len(keys)):
+                    heading=txt(cells[0])
+                    # Only explicit organisational headings, not legends or annex notes.
+                    if len(heading)<250 and re.match(r'^(?:ministerio|secretaria|direccion|subdireccion|delegacion|subdelegacion|gerencia|servicio|unidad|instituto|agencia|jefatura|oficina|centro)\b',norm(heading)) and not re.search(r'\b(?:meritos|requisitos|observaciones|excluidos|convocatoria)\b',norm(heading)):
+                        section=heading
+                    continue
                 if len(cells)!=len(keys) or any(c.get('colspan','1')!='1' or c.get('rowspan','1')!='1' for c in cells):
                     skipped+=1; continue
                 vals={k:txt(c) for k,c in zip(keys,cells) if k}
@@ -283,22 +290,45 @@ def obtain_doc(id,data,force=False):
     if p.exists() and not force: return load(p,{})
     raw=fetch(f'{BASE}/diario_boe/xml.php?id={id}')
     doc=parse_with_pdf(raw,id)
+    # Never discard previously recovered literal evidence on reprocessing.
+    if force and p.exists():
+        old=load(p,{})
+        def identity(r):return (r.get('codigo_rpt'),r.get('orden'),norm(r.get('unidad_publicada')),norm(r.get('denominacion')),norm(r.get('ubicacion_original') or (r.get('provincia','')+' '+r.get('localidad',''))))
+        previous=old.get('puestos',[])
+        by={identity(r):r for r in doc['puestos']}
+        for r in previous:
+            k=identity(r)
+            if k not in by:doc['puestos'].append(r);by[k]=r
+            elif r.get('funciones') and not by[k].get('funciones'):
+                # Keep the older literal source and full row; do not combine unrelated cells.
+                idx=doc['puestos'].index(by[k]);doc['puestos'][idx]=r;by[k]=r
+        if doc.get('pdf_pendiente') and not old.get('pdf_pendiente') and previous:
+            doc['avisos'].append('Conservada extracción previa ante error PDF')
     atomic(p,doc)
     print(f'{id}: {len(doc["puestos"])} puestos ({doc.get("pdf_puestos_anadidos",0)} PDF); {len(doc["avisos"])} avisos',flush=True)
     return doc
 
 def reprocess(data,limit):
     paths=sorted((data/'documentos').glob('BOE-A-*.json'))
+    logpath=data/'reprocesado_estado.json'
+    attempts=load(logpath,{})
+    today=dt.date.today()
     candidates=[]
     for p in paths:
         d=load(p,{})
-        if d.get('version_extractor',1)<VERSION_EXTRACTOR or d.get('pdf_pendiente'):
-            candidates.append(p)
-    for p in candidates[:limit]:
+        if d.get('excluido_ambito'):continue
+        if not (d.get('pdf_pendiente') or (d.get('version_extractor',1)<VERSION_EXTRACTOR and (not d.get('puestos') or d.get('avisos') or any(not r.get('funciones') for r in d.get('puestos',[]))))):continue
+        last=attempts.get(p.stem,'')
+        if last and (today-dt.date.fromisoformat(last)).days<7:continue
+        # First known partial tables, then unseen documents; failed attempts rotate instead of starving the queue.
+        candidates.append((not bool(d.get('puestos')),last,p))
+    candidates.sort()
+    for _,_,p in candidates[:max(0,limit)]:
         try:obtain_doc(p.stem,data,force=True)
         except Exception as e: print(f'{p.stem}: ERROR al reprocesar, se conserva versión anterior: {e}',file=sys.stderr,flush=True)
-    print(f'Reprocesados intentados: {min(len(candidates),limit)} / {len(candidates)} pendientes de versión o PDF',flush=True)
-
+        attempts[p.stem]=today.isoformat()
+        atomic(logpath,attempts)
+    print(f'Reprocesados intentados: {min(len(candidates),max(0,limit))} / {len(candidates)} elegibles (espera 7 días entre reintentos)',flush=True)
 def day_range(a,b):
     while a<=b:
         yield a.isoformat();a+=dt.timedelta(days=1)

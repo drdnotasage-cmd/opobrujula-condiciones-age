@@ -32,13 +32,9 @@ def build(repo,cfg):
     def hits(s):return frozenset(k for k,p in compiled.items() if p.search(N(s)))
     def org(s,t='',m=''):
         a,b,c=hits(s),hits(t),hits(m)
-        if len(a)>1:return None
-        if a:
-            if len(b)==1 and a!=b:return None
-            return next(iter(a))
-        if len(b)==1:return next(iter(b))
-        if not b and len(c)==1:return next(iter(c))
-        return None
+        # When explicit unit evidence exists, require no incompatible named organisation.
+        if len(a|b|c)>1:return None
+        return next(iter(a|b|c),None)
     geos=C.defaultdict(set);provinces=set()
     def variant(p,l):return {N(l),N(l+' '+p),N(p+' '+l),N(p+' - '+l)}
     for p,l,raw in cfg['geoPairs']:
@@ -68,7 +64,7 @@ def build(repo,cfg):
             unit=r['unidad_publicada'];m=N(r['ministerio_publicador']);a=org(unit,t,r['ministerio_publicador'])
             p,l=geo(r['provincia'],r['localidad'],r['ubicacion_original'])
             if not p or not l:audit['Convocatoria sin territorio inequívoco']+=1;continue
-            if not a and (hits(unit) or hits(t) or not m.startswith('MINISTERIO') or not N(unit)):
+            if not a and (hits(unit) or hits(t) or hits(r['ministerio_publicador']) or not m.startswith('MINISTERIO') or not N(unit)):
                 audit['Organismo ambiguo/no identificado']+=1;continue
             if not valid_url(r['url_fuente']):audit['Fuente inválida']+=1;continue
             for g in ('C1','C2'):
@@ -104,6 +100,19 @@ def build(repo,cfg):
     stats={'rows':len(rows),'mobility':len(mob),'ss':len(ss),'audit':dict(audit),'organisms':dict(groups)}
     meta={'schema':2,'fecha_desde':'2020-01-01','fecha_hasta':min(cv['hasta'],av['hasta']),'convocatorias':{**cv,'documentos':len(cd)},'adjudicaciones':{**av,'documentos':len(ad)}}
     obj={k:cfg[k] for k in ('patterns','provinceAliases','localityAliases','conditions')}
+    for k in ('salaryTables','offices','sourceStatus','activity'):
+        obj[k]=cfg.get(k,{} if k in ('salaryTables','sourceStatus') else [])
+    locator=repo/'data_normativa'/'indice.json'
+    if locator.exists():
+        state=read(locator);obj['sourceCandidates']=[r for r in state.get('sources',{}).values() if len(r)==5 and valid_url(r[4]) and r[0] in ('AGE',*cfg['patterns'])]
+        obj['sourceStatus']['locatorDays']=sum(v=='ok' for v in state.get('days',{}).values())
+    else:obj['sourceCandidates']=[]
+    legends=repo/'data_normativa'/'claves.json'
+    obj['observations']=dict(cfg.get('observations',{}))
+    if legends.exists():
+        for bid,v in read(legends).items():
+            if v.get('state')=='ok' and v.get('definitions') and valid_url(v.get('url','')):
+                obj['observations'][bid]=v['definitions']
     obj.update(records=rows,mobility=mob,ss=ss,documents=docs,stats=stats,meta=meta)
     return obj
 def main():
