@@ -2,7 +2,7 @@ name: Publicar catálogo OpoBrújula
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Recopilar condiciones AGE - BOE", "Recopilar adjudicaciones AGE - BOE"]
+    workflows: ["Recopilar condiciones AGE - BOE", "Recopilar adjudicaciones AGE - BOE", "Localizar normativa oficial AGE"]
     types: [completed]
     branches: [main]
   schedule:
@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validar extracción y fuentes
+        run: python -m unittest discover -s tests -q
       - name: Generar y comprobar catálogo
         run: python actualizar_catalogo.py
       - name: Publicar solamente si hay cambios
