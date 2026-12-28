@@ -1,0 +1,1678 @@
+{
+  "BOE-A-2024-11899": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-11899",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO: 3000 €",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO: 3300 €",
+      "AH": "PUESTO DE INSPEC. FRONTERIZA CON APLIAC.DE HORARIO SEGUN ACUERDO DE CONSEJO DE MINISTROS DE 07-02-06",
+      "PIF": "PUESTO QUE ATIENDE FUNCIONES EN UN PUESTO DE INSPECCION FRONTERIZA",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA",
+      "24H": "PUESTOS CON HORARIO DE INSPECCION 24 HORAS ACUERDO CONSEJO MINISTROS FEBRERO 2006"
+    }
+  },
+  "BOE-A-2025-25842": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25842",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009.",
+      "HT": "HORARIO TARDE.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2026-13051": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-13051",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL.",
+      "PIF": "PUESTO QUE ATIENDE FUNCIONES EN UN PUESTO DE INSPECCION FRONTERIZA.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA.",
+      "AH": "PUESTO DE INSPEC. FRONTERIZA CON APLIAC.DE HORARIO SEGUN ACUERDO DE CONSEJO DE MINISTROS DE 07-02-06."
+    }
+  },
+  "BOE-A-2024-4169": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-4169",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2022-11856": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-11856",
+    "definitions": {}
+  },
+  "BOE-A-2026-13505": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-13505",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA."
+    }
+  },
+  "BOE-A-2025-2516": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-2516",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "HE": "HORARIO ESPECIAL.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA."
+    }
+  },
+  "BOE-A-2025-617": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-617",
+    "definitions": {
+      "AP": "Atención y asesoramiento al público.",
+      "HE": "Horario especial.",
+      "LCA": "El conoci. Lengua ofic. C. A. será considerado mérito releva.",
+      "APC1": "Atención público mañana y tarde (Apdo. 5.º1 Res. SGAP 20 de diciembre de 2005) con Inc. en total C. específico:3000 E."
+    }
+  },
+  "BOE-A-2022-1865": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-1865",
+    "definitions": {}
+  },
+  "BOE-A-2023-12155": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12155",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA."
+    }
+  },
+  "BOE-A-2022-10580": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-10580",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009.",
+      "HT": "HORARIO TARDE.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2020-14792": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-14792",
+    "definitions": {
+      "APC1": "Atencion publico mañana y tarde (Apdo. 5º1 Res. SGAP 20-12-2005) con Inc. en total C. especifico: 3.000 €.",
+      "MA3": "Puesto de prestac. directa y especif.de Serv. a los Ciudadanos. Medida A3 de Fondos Adic. 2007-2009.",
+      "APC2": "Atención público mañana y tarde (Apdo. 5º1 Res. SGAP 20-12-2005) con inc.en total C.Especifico: 3.300 €.",
+      "AP": "Atención y asesoramiento al público.",
+      "HT": "horario tarde."
+    }
+  },
+  "BOE-A-2020-10871": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-10871",
+    "definitions": {}
+  },
+  "BOE-A-2020-5981": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-5981",
+    "definitions": {}
+  },
+  "BOE-A-2022-7727": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-7727",
+    "definitions": {
+      "APC1": "Atención público mañana y tarde (apdo. 5.º 1 Res. SGAP 20 de diciembre de 2005) con inc. En total C. Especifico: 3000 e.",
+      "HE": "horario especial.",
+      "AP": "Atención y Asesoramiento al Público.",
+      "LCA": "el conoci. Lengua ofic. CA. Sera considerado merito releva."
+    }
+  },
+  "BOE-A-2024-11215": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-11215",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2021-10674": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-10674",
+    "definitions": {}
+  },
+  "BOE-A-2023-12427": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12427",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-18383": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-18383",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2022-21697": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-21697",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009"
+    }
+  },
+  "BOE-A-2024-14846": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-14846",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2025-12230": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-12230",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2022-3325": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-3325",
+    "definitions": {
+      "APC2": "Atención público mañana y tarde (apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total C. Específico: 3300E.",
+      "MA3": "Puesto de prestac. directa y especif. de serv. a los ciudadanos. Medida A3 de fondos adic. 2007-2009.",
+      "APC1": "Atención publico mañana y tarde (apdo. 5.º1 Res. SGAP 20-12-2005) con inc. en total C. Específico: 3000E."
+    }
+  },
+  "BOE-A-2022-1910": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-1910",
+    "definitions": {
+      "AP": "Atención y asesoramiento al publico."
+    }
+  },
+  "BOE-A-2023-9429": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-9429",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "H2": "ESTOS PUESTOS PODRAN DESARROLLAR SU ACTIVIDAD EN JORNADA DE TARDE/NOCHE.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2026-18113": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-18113",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-23854": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-23854",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 de diciembre de 2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 de diciembre de 2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-19010": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-19010",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2023-15493": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15493",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PÚBLICO",
+      "HE": "HORARIO ESPECIAL",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2025-4720": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4720",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2025-10338": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-10338",
+    "definitions": {
+      "AP": "Atención y asesoramiento al publico.",
+      "H2": "Estos puestos podrán desarrollar su actividad en jornada de tarde/noche."
+    }
+  },
+  "BOE-A-2022-10577": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-10577",
+    "definitions": {}
+  },
+  "BOE-A-2025-12350": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-12350",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2026-22242": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-22242",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2023-20903": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-20903",
+    "definitions": {
+      "HE": "Horario especial.",
+      "AP": "Atención y asesoramiento al público.",
+      "APC1": "Atención público mañana y tarde (apdo. 5º1 res. SGAP 20-12-2005) con inc. en total c. especifico: 3000 E."
+    }
+  },
+  "BOE-A-2026-2574": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-2574",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2023-15855": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15855",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC. DIRECTA Y ESPECIF. DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2026-12934": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-12934",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "H2": "ESTOS PUESTOS PODRAN DESARROLLAR SU ACTIVIDAD EN JORNADA DE TARDE/NOCHE",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2022-15215": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-15215",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3300 €.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2026-5458": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-5458",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2023-22034": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-22034",
+    "definitions": {}
+  },
+  "BOE-A-2025-4729": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4729",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "VT": "VIGENCIA TEMPORAL"
+    }
+  },
+  "BOE-A-2023-15490": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15490",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5º,1, RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECÍFICO:3.300 €."
+    }
+  },
+  "BOE-A-2025-5646": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-5646",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2024-23979": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-23979",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO.",
+      "24H": "PUESTOS CON HORARIO DE INSPECCIÓN 24 HORAS ACUERDO CONSEJO MINISTROS FEBRERO 2006.",
+      "PIF": "PUESTO QUE ATIENDE FUNCIONES EN UN PUESTO DE INSPECCIÓN FRONTERIZA."
+    }
+  },
+  "BOE-A-2025-903": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-903",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2022-15650": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-15650",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2025-23631": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-23631",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PÚBLICO.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º,1, RES. SGAP 20 de diciembre de 2005) CON INC.EN TOTAL C.ESPECÍFICO:3300E."
+    }
+  },
+  "BOE-A-2020-9973": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-9973",
+    "definitions": {}
+  },
+  "BOE-A-2020-15088": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-15088",
+    "definitions": {}
+  },
+  "BOE-A-2026-4251": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-4251",
+    "definitions": {
+      "24H": "PUESTOS CON HORARIO DE INSPECCIÓN 24 HORAS ACUERDO CONSEJO MINISTROS FEBRERO 2006",
+      "PIF": "PUESTO QUE ATIENDE FUNCIONES EN UN PUESTO DE INSPECCIÓN FRONTERIZA",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO",
+      "HE": "HORARIO ESPECIAL",
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2023-12355": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12355",
+    "definitions": {
+      "AP": "Atencion y Asesoramiento al Publico.",
+      "PIF": "Puesto que atiende funciones en un Puesto de Inspeccion Fronteriza."
+    }
+  },
+  "BOE-A-2020-7895": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-7895",
+    "definitions": {}
+  },
+  "BOE-A-2023-13462": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-13462",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2022-8859": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-8859",
+    "definitions": {}
+  },
+  "BOE-A-2026-18920": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-18920",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO",
+      "HE": "HORARIO ESPECIAL"
+    }
+  },
+  "BOE-A-2025-25420": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25420",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2025-1504": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-1504",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2022-19102": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-19102",
+    "definitions": {
+      "HE": "Horario Especial.",
+      "APC2": "Atención Público Mañana y Tarde (Apdo. 5.º1 Res. SGAP 20 12 2005) Con Inc. En Total C. Especifico: 3300 Euros."
+    }
+  },
+  "BOE-A-2022-4614": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-4614",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2022-5074": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-5074",
+    "definitions": {
+      "AP": "Atencion y asesoramiento al publico.",
+      "HE": "Horario especial."
+    }
+  },
+  "BOE-A-2022-9128": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-9128",
+    "definitions": {}
+  },
+  "BOE-A-2025-23853": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-23853",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2026-6250": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-6250",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C.ESPECÍFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERÁ CONSIDERADO MÉRITO RELEVA.",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO.",
+      "APC1": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C.ESPECÍFICO:3000E."
+    }
+  },
+  "BOE-A-2021-10990": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-10990",
+    "definitions": {}
+  },
+  "BOE-A-2026-24461": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24461",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2026-11603": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-11603",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2025-21246": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-21246",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2024-14850": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-14850",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2023-15752": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15752",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2025-14819": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-14819",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000E.",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2021-17849": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-17849",
+    "definitions": {
+      "AP": "Atención y asesoramiento al publico.",
+      "APC2": "Atención publico mañana y tarde (Apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total C. Especifico: 3300E.",
+      "APC1": "Atención publico mañana y tarde (Apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total C. Especifico: 3000E."
+    }
+  },
+  "BOE-A-2021-8823": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-8823",
+    "definitions": {}
+  },
+  "BOE-A-2023-14742": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-14742",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2023-9069": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-9069",
+    "definitions": {
+      "AP": "Atención y Asesoramiento al Público."
+    }
+  },
+  "BOE-A-2023-4952": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-4952",
+    "definitions": {
+      "AP": "Atención y asesoramiento al público."
+    }
+  },
+  "BOE-A-2021-3110": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-3110",
+    "definitions": {}
+  },
+  "BOE-A-2020-5664": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-5664",
+    "definitions": {}
+  },
+  "BOE-A-2026-6510": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-6510",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2021-4336": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-4336",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C. ESPECÍFICO:3300E * APC1: ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECÍFICO: 3000E * A.P: ATENCIÓN Y ASESORAMIENTO AL PÚBLICO * TPM: TÍTULO/ CAPACIT. FUNCIONES PREVENTIVAS NIVEL INTERMEDIO."
+    }
+  },
+  "BOE-A-2022-7585": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-7585",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "LCA": "EL CONOCI. LENGUA OFIC. C. A. SERA CONSIDERADO MERITO RELEVA.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2022-3365": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-3365",
+    "definitions": {
+      "AP": "Atención y asesoramiento al público.",
+      "APC1": "Atención publico mañana y tarde (apdo. 5.º1 Res. SGAP 20 de diciembre de 2005) con inc. en total c. especifico: 3000 E.",
+      "HE": "Horario especial (turno de tarde).",
+      "APC2": "Atención público mañana y tarde (apdo. 5.º1 Res. SGAP 20 de diciembre de 2005) con inc. en total c. especifico: 3300 E."
+    }
+  },
+  "BOE-A-2024-26138": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-26138",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E ."
+    }
+  },
+  "BOE-A-2024-3311": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-3311",
+    "definitions": {
+      "AP": "Atención y asesoramiento al público."
+    }
+  },
+  "BOE-A-2026-15609": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-15609",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "HT": "HORARIO TARDE."
+    }
+  },
+  "BOE-A-2026-10824": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-10824",
+    "definitions": {
+      "H0": "PRESENCIA OBLIGADA FINES DE SEMANA ALTERNOS Y 6 FESTIVOS."
+    }
+  },
+  "BOE-A-2026-24214": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24214",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2025-5368": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-5368",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2020-1420": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-1420",
+    "definitions": {}
+  },
+  "BOE-A-2021-6411": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-6411",
+    "definitions": {}
+  },
+  "BOE-A-2023-19284": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-19284",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2026-25216": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25216",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2021-287": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-287",
+    "definitions": {}
+  },
+  "BOE-A-2021-12077": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-12077",
+    "definitions": {}
+  },
+  "BOE-A-2021-4014": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-4014",
+    "definitions": {}
+  },
+  "BOE-A-2022-7152": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-7152",
+    "definitions": {
+      "APC1": "Atención publico mañana y tarde (Apdo. 5.º 1 Res. SGAP 20-12-2005) con Inc. en total C. Específico: 3000 €.",
+      "AP": "Atención y asesoramiento al público."
+    }
+  },
+  "BOE-A-2023-23425": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-23425",
+    "definitions": {}
+  },
+  "BOE-A-2024-728": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-728",
+    "definitions": {
+      "AP": "Atención y asesoramiento al publico."
+    }
+  },
+  "BOE-A-2024-18652": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-18652",
+    "definitions": {
+      "APC1": "Atención publico mañana y tarde (apdo. 5º1 Res. SGAP 20-12-2005) con inc. en total C. Específico: 3000 euros."
+    }
+  },
+  "BOE-A-2022-7529": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-7529",
+    "definitions": {}
+  },
+  "BOE-A-2021-7663": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-7663",
+    "definitions": {}
+  },
+  "BOE-A-2026-20030": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-20030",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2026-10692": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-10692",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-6632": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-6632",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2025-10281": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-10281",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-4353": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4353",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2024-9551": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-9551",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-6315": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-6315",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2026-7310": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-7310",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2025-6628": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-6628",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-24144": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24144",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "HE": "HORARIO ESPECIAL",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2021-14303": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-14303",
+    "definitions": {}
+  },
+  "BOE-A-2021-18509": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-18509",
+    "definitions": {}
+  },
+  "BOE-A-2022-18736": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-18736",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2023-10362": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-10362",
+    "definitions": {
+      "AP": "Atencion y asesoramiento al publico."
+    }
+  },
+  "BOE-A-2023-12431": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12431",
+    "definitions": {
+      "APC2": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C. ESPECIFICO: 3.300 €.",
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C. ESPECIFICO: 3.000 €."
+    }
+  },
+  "BOE-A-2023-9303": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-9303",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000."
+    }
+  },
+  "BOE-A-2023-548": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-548",
+    "definitions": {
+      "AP": "Atención y Asesoramiento al Público.",
+      "APC1": "Atención público mañana y tarde (Apdo. 5.º1 Res. SGAP 20-12-2005) con Inc. en total C. Especifico: 3000 euros.",
+      "APC2": "Atención público mañana y tarde (Apdo. 5.º1 Res. SGAP 20-12-2005) con Inc. en total C. Especifico: 3300 euros."
+    }
+  },
+  "BOE-A-2024-6143": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-6143",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2024-21153": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-21153",
+    "definitions": {
+      "APC1": "Atención público mañana y tarde (Apdo. 5.º1 Res. SGAP 20 de diciembre de 2005) con Inc. en total C. específico: 3000 E.",
+      "AP": "Atención y asesoramiento al público."
+    }
+  },
+  "BOE-A-2025-22464": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-22464",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2025-19063": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-19063",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO.",
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 de diciembre de 2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-18322": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-18322",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2025-4719": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4719",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-26056": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26056",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-3026": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-3026",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-1291": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-1291",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-24138": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24138",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2020-5980": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-5980",
+    "definitions": {}
+  },
+  "BOE-A-2021-18088": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-18088",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000E."
+    }
+  },
+  "BOE-A-2026-4795": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-4795",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-4801": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-4801",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2022-301": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-301",
+    "definitions": {
+      "AP": "Atención y Asesoramiento al Público",
+      "APC1": "Atención público mañana y tarde (Apdo. 5.º1 Res. SGAP 20-12-2005) con inc. en total c. específico: 3.000 euros."
+    }
+  },
+  "BOE-A-2022-10704": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-10704",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2022-10576": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-10576",
+    "definitions": {
+      "AP": "Atención y Asesoramiento al Público.",
+      "APC2": "Atención público mañana y tarde (apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total C. específico: 3300 e."
+    }
+  },
+  "BOE-A-2022-9206": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-9206",
+    "definitions": {}
+  },
+  "BOE-A-2023-12434": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12434",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000 €."
+    }
+  },
+  "BOE-A-2023-6484": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-6484",
+    "definitions": {
+      "AP": "Atención y asesoramiento al publico.",
+      "APC2": "Atención publico mañana y tarde (apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total c. especifico: 3300 E.",
+      "APC1": "Atención publico mañana y tarde (apdo. 5.º 1 Res. SGAP 20-12-2005) con inc. en total c. especifico: 3000 E."
+    }
+  },
+  "BOE-A-2023-23805": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-23805",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º,1, RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO:3000 E."
+    }
+  },
+  "BOE-A-2023-21938": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-21938",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "HT": "HORARIO TARDE."
+    }
+  },
+  "BOE-A-2025-9933": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-9933",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2024-14847": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-14847",
+    "definitions": {
+      "HE": "Horario Especial."
+    }
+  },
+  "BOE-A-2024-22475": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-22475",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20 de diciembre de 2005) CON INC. EN TOTAL C. ESPECIFICO: 3000E.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2024-19219": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-19219",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2020-424": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-424",
+    "definitions": {}
+  },
+  "BOE-A-2021-11324": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-11324",
+    "definitions": {}
+  },
+  "BOE-A-2021-11405": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-11405",
+    "definitions": {}
+  },
+  "BOE-A-2026-5459": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-5459",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2021-18637": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-18637",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2021-4657": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-4657",
+    "definitions": {}
+  },
+  "BOE-A-2021-18092": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-18092",
+    "definitions": {
+      "AP": "Atención y asesoramiento al público."
+    }
+  },
+  "BOE-A-2021-621": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-621",
+    "definitions": {}
+  },
+  "BOE-A-2021-7380": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-7380",
+    "definitions": {}
+  },
+  "BOE-A-2023-13616": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-13616",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2022-20726": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-20726",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E",
+      "HE": "HORARIO ESPECIAL",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2022-4069": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-4069",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C. ESPECÍFICO:3300E.",
+      "APC1": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C. ESPECÍFICO:3000E."
+    }
+  },
+  "BOE-A-2023-15377": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15377",
+    "definitions": {
+      "APC1": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º,1, RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000E.",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2023-15378": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15378",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO."
+    }
+  },
+  "BOE-A-2023-14741": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-14741",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000 E."
+    }
+  },
+  "BOE-A-2023-14944": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-14944",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2023-9430": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-9430",
+    "definitions": {
+      "APC2": "Atención publico mañana y tarde (apdo. 5.º 1 Res. SGAP 20 de diciembre de 2005) Con inc. en total C. especifico:3.300 €."
+    }
+  },
+  "BOE-A-2024-12415": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-12415",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2023-8509": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-8509",
+    "definitions": {}
+  },
+  "BOE-A-2024-15871": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-15871",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-23977": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-23977",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-18125": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-18125",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECÍFICO: 3.300 €."
+    }
+  },
+  "BOE-A-2024-24605": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-24605",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-20012": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-20012",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO."
+    }
+  },
+  "BOE-A-2024-3619": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-3619",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL"
+    }
+  },
+  "BOE-A-2024-6808": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-6808",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-3985": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-3985",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2024-3391": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-3391",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2024-9753": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-9753",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL.",
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2025-22463": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-22463",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "HE": "HORARIO ESPECIAL."
+    }
+  },
+  "BOE-A-2025-4349": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4349",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECÍFICO:3000E."
+    }
+  },
+  "BOE-A-2025-18024": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-18024",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2026-15396": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-15396",
+    "definitions": {}
+  },
+  "BOE-A-2026-1108": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-1108",
+    "definitions": {
+      "VT": "VIGENCIA TEMPORAL."
+    }
+  },
+  "BOE-A-2025-654": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-654",
+    "definitions": {
+      "APC2": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20 DE DICIEMBRE DE 2005) CON INC.EN TOTAL C. ESPECIFICO: 3300E."
+    }
+  },
+  "BOE-A-2025-6822": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-6822",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-23544": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-23544",
+    "definitions": {
+      "24H": "PUESTOS CON HORARIO DE INSPECCION 24 HORAS ACUERDO CONSEJO MINISTROS FEBRERO 2006",
+      "PIF": "PUESTO QUE ATIENDE FUNCIONES EN UN PUESTO DE INSPECCION FRONTERIZA"
+    }
+  },
+  "BOE-A-2026-22472": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-22472",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-18838": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-18838",
+    "definitions": {
+      "VT": "VIGENCIA TEMPORAL."
+    }
+  },
+  "BOE-A-2026-19783": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-19783",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-25409": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25409",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2026-256": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-256",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3000E."
+    }
+  },
+  "BOE-A-2026-26124": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26124",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3300E.",
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO."
+    }
+  },
+  "BOE-A-2026-26053": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-26053",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2020-1738": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-1738",
+    "definitions": {}
+  },
+  "BOE-A-2026-5904": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-5904",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2026-4253": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-4253",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2026-6433": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-6433",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2020-6260": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2020-6260",
+    "definitions": {}
+  },
+  "BOE-A-2021-17298": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-17298",
+    "definitions": {}
+  },
+  "BOE-A-2021-16098": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-16098",
+    "definitions": {}
+  },
+  "BOE-A-2021-14304": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-14304",
+    "definitions": {
+      "HE": "Horario especial."
+    }
+  },
+  "BOE-A-2021-5283": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-5283",
+    "definitions": {}
+  },
+  "BOE-A-2021-5702": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-5702",
+    "definitions": {}
+  },
+  "BOE-A-2021-3327": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-3327",
+    "definitions": {}
+  },
+  "BOE-A-2021-18087": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-18087",
+    "definitions": {
+      "APC2": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E"
+    }
+  },
+  "BOE-A-2022-364": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-364",
+    "definitions": {}
+  },
+  "BOE-A-2022-17122": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-17122",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5.º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2022-22149": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22149",
+    "definitions": {}
+  },
+  "BOE-A-2022-7151": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-7151",
+    "definitions": {
+      "APC2": "Atención publico mañana y tarde (apdo. 5.º 1 Res. SGAP 20 de diciembre de 2005) con inc. en total c. específico: 3.300 euros."
+    }
+  },
+  "BOE-A-2022-9777": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-9777",
+    "definitions": {
+      "HE": "HORARIO ESPECIAL"
+    }
+  },
+  "BOE-A-2022-8751": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-8751",
+    "definitions": {
+      "VT": "VIGENCIA TEMPORAL"
+    }
+  },
+  "BOE-A-2023-10146": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-10146",
+    "definitions": {
+      "VT": "Vigencia Temporal."
+    }
+  },
+  "BOE-A-2023-12278": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-12278",
+    "definitions": {
+      "APC2": "Atención Publico Mañana y Tarde (Apdo. 5º 1 Res. SGAP 20-12-2005) Con Inc. en total C. Especifico: 3300E."
+    }
+  },
+  "BOE-A-2024-15124": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-15124",
+    "definitions": {
+      "VT": "VIGENCIA TEMPORAL"
+    }
+  },
+  "BOE-A-2023-15586": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-15586",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E.",
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2023-9428": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-9428",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2023-13461": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-13461",
+    "definitions": {
+      "APC2": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3300E."
+    }
+  },
+  "BOE-A-2024-19220": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-19220",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO.",
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  },
+  "BOE-A-2024-7226": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-7226",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-641": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-641",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2024-21865": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-21865",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO* A.R: A REGULARIZAR CUANDO QUEDE VACANTE."
+    }
+  },
+  "BOE-A-2025-24044": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-24044",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2025-12229": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-12229",
+    "definitions": {
+      "MA3": "PUESTO DE PRESTAC.DIRECTA Y ESPECIF.DE SERV. A LOS CIUDADANOS. MEDIDA A3 DE FONDOS ADIC. 2007-2009."
+    }
+  },
+  "BOE-A-2024-9865": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-9865",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECÍFICO: 3300E"
+    }
+  },
+  "BOE-A-2025-4441": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-4441",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-18376": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-18376",
+    "definitions": {
+      "HT": "HORARIO TARDE."
+    }
+  },
+  "BOE-A-2026-19350": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-19350",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO"
+    }
+  },
+  "BOE-A-2025-5935": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-5935",
+    "definitions": {
+      "APC1": "ATENCION PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E."
+    }
+  },
+  "BOE-A-2026-11644": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-11644",
+    "definitions": {
+      "AP": "ATENCION Y ASESORAMIENTO AL PUBLICO."
+    }
+  },
+  "BOE-A-2026-24213": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24213",
+    "definitions": {
+      "APC2": "ATENCIÓN PÚBLICO MAÑANA Y TARDE (APDO. 5.º 1 RES. SGAP 20-12-2005) CON INC. EN TOTAL C. ESPECIFICO: 3300E."
+    }
+  },
+  "BOE-A-2026-20762": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-20762",
+    "definitions": {
+      "AP": "ATENCIÓN Y ASESORAMIENTO AL PÚBLICO."
+    }
+  },
+  "BOE-A-2026-22643": {
+    "state": "ok",
+    "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-22643",
+    "definitions": {
+      "APC1": "ATENCIÓN PUBLICO MAÑANA Y TARDE (APDO. 5º1 RES. SGAP 20-12-2005) CON INC.EN TOTAL C.ESPECIFICO:3000E"
+    }
+  }
+}
