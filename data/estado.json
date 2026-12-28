@@ -10206,5 +10206,9 @@
   "2026-12-26": {
     "estado": "ok",
     "documentos": 0
+  },
+  "2026-12-27": {
+    "estado": "sin_sumario_404_domingo",
+    "documentos": 0
   }
 }
