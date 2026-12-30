@@ -8,7 +8,7 @@
   "tablas": 1,
   "tablas_reconocidas": 1,
   "avisos": [
-    "Tabla 1: 3 filas con formato no reconocido",
+    "Tabla 1: 2 filas con formato no reconocido",
     "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
   ],
   "puestos": [
@@ -137,7 +137,7 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
+  "version_extractor": 4,
   "pdf_tablas_reconocidas": 4,
   "pdf_puestos_anadidos": 0
 }

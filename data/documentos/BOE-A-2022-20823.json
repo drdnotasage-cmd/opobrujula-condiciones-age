@@ -8,8 +8,8 @@
   "tablas": 2,
   "tablas_reconocidas": 2,
   "avisos": [
-    "Tabla 1: 50 filas con formato no reconocido",
-    "Tabla 2: 7 filas con formato no reconocido",
+    "Tabla 1: 49 filas con formato no reconocido",
+    "Tabla 2: 6 filas con formato no reconocido",
     "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
     "PDF: Tabla 1: 4 filas con formato no reconocido",
     "PDF: Tabla 2: 4 filas con formato no reconocido",
@@ -489,7 +489,7 @@
       "pagina_pdf": "25"
     }
   ],
-  "version_extractor": 2,
+  "version_extractor": 4,
   "pdf_tablas_reconocidas": 10,
   "pdf_puestos_anadidos": 15
 }

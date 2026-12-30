@@ -7,12 +7,7 @@
   "excluido_ambito": false,
   "tablas": 2,
   "tablas_reconocidas": 2,
-  "avisos": [
-    "Tabla 1: 1 filas con formato no reconocido",
-    "Tabla 2: 1 filas con formato no reconocido",
-    "PDF sin páginas con encabezado de puesto, código y grupo detectable; puede carecer de código o requerir OCR",
-    "PDF sin tablas RPT compatibles: revisión manual"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2022-17122",
@@ -263,7 +258,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 0,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }
