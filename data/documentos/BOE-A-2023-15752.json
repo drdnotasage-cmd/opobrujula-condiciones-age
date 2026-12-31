@@ -7,12 +7,7 @@
   "excluido_ambito": false,
   "tablas": 30,
   "tablas_reconocidas": 30,
-  "avisos": [
-    "Tabla 24: 1 filas con formato no reconocido",
-    "Tabla 30: 1 filas con formato no reconocido",
-    "PDF página 49: posible anexo sin tabla compatible",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2023-15752",
@@ -1131,7 +1126,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 43,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }

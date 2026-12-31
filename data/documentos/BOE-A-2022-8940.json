@@ -8,8 +8,7 @@
   "tablas": 2,
   "tablas_reconocidas": 2,
   "avisos": [
-    "Tabla 1: 1 filas con formato no reconocido",
-    "Tabla 2: 2 filas con formato no reconocido",
+    "Tabla 2: 1 filas con formato no reconocido",
     "PDF página 36: posible anexo sin tabla compatible",
     "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
   ],
@@ -294,7 +293,7 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
+  "version_extractor": 4,
   "pdf_tablas_reconocidas": 20,
   "pdf_puestos_anadidos": 0
 }

@@ -7,11 +7,7 @@
   "excluido_ambito": false,
   "tablas": 27,
   "tablas_reconocidas": 26,
-  "avisos": [
-    "Tabla 24: 1 filas con formato no reconocido",
-    "Tabla 26: 1 filas con formato no reconocido",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2023-13827",
@@ -1006,7 +1002,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 34,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }
