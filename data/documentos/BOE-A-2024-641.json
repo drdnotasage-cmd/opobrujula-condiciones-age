@@ -7,11 +7,7 @@
   "excluido_ambito": false,
   "tablas": 118,
   "tablas_reconocidas": 118,
-  "avisos": [
-    "Tabla 118: 1 filas con formato no reconocido",
-    "PDF página 158: posible anexo sin tabla compatible",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2024-641",
@@ -231,7 +227,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 142,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }

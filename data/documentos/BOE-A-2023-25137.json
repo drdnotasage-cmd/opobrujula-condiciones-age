@@ -7,12 +7,7 @@
   "excluido_ambito": false,
   "tablas": 57,
   "tablas_reconocidas": 57,
-  "avisos": [
-    "Tabla 48: 1 filas con formato no reconocido",
-    "Tabla 57: 1 filas con formato no reconocido",
-    "PDF página 81: posible anexo sin tabla compatible",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2023-25137",
@@ -1751,7 +1746,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 81,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }
