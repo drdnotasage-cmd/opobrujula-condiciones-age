@@ -14,7 +14,12 @@
       "texto": "PUBLICA la resolución del concurso convocado por Orden PJC/962/2026, de 11 de septiembre"
     }
   ],
-  "posteriores": [],
+  "posteriores": [
+    {
+      "id": "BOE-A-2026-27606",
+      "texto": "CORRECCIÓN de erratas en BOE núm. 324 de 31 de diciembre de 2026"
+    }
+  ],
   "ordenes_afectados": [],
   "filas": [],
   "avisos": [
