@@ -10226,5 +10226,9 @@
   "2026-12-31": {
     "estado": "ok",
     "documentos": 2
+  },
+  "2027-01-01": {
+    "estado": "ok",
+    "documentos": 0
   }
 }
