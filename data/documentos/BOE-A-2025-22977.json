@@ -8,7 +8,7 @@
   "tablas": 1,
   "tablas_reconocidas": 1,
   "avisos": [
-    "Tabla 1: 777 filas con formato no reconocido",
+    "Tabla 1: 776 filas con formato no reconocido",
     "PDF página 122: posible anexo sin tabla compatible",
     "Extracción PDF textual: comprobar cobertura y filas frente al anexo original",
     "PDF: Tabla 1: 5 filas con formato no reconocido",
@@ -3685,7 +3685,7 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
+  "version_extractor": 4,
   "pdf_tablas_reconocidas": 106,
   "pdf_puestos_anadidos": 0
 }

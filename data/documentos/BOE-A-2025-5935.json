@@ -7,12 +7,7 @@
   "excluido_ambito": false,
   "tablas": 5,
   "tablas_reconocidas": 5,
-  "avisos": [
-    "Tabla 4: 1 filas con formato no reconocido",
-    "Tabla 5: 1 filas con formato no reconocido",
-    "PDF página 26: posible anexo sin tabla compatible",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2025-5935",
@@ -387,7 +382,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 9,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }

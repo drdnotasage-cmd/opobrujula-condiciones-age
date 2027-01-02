@@ -7,10 +7,7 @@
   "excluido_ambito": false,
   "tablas": 4,
   "tablas_reconocidas": 4,
-  "avisos": [
-    "Tabla 4: 1 filas con formato no reconocido",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2025-12443",
@@ -385,7 +382,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 8,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }

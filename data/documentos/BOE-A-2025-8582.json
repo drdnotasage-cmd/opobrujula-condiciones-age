@@ -7,11 +7,7 @@
   "excluido_ambito": false,
   "tablas": 17,
   "tablas_reconocidas": 17,
-  "avisos": [
-    "Tabla 16: 1 filas con formato no reconocido",
-    "Tabla 17: 1 filas con formato no reconocido",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2025-8582",
@@ -572,7 +568,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 17,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }

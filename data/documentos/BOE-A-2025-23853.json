@@ -7,10 +7,7 @@
   "excluido_ambito": false,
   "tablas": 18,
   "tablas_reconocidas": 18,
-  "avisos": [
-    "Tabla 18: 1 filas con formato no reconocido",
-    "Extracción PDF textual: comprobar cobertura y filas frente al anexo original"
-  ],
+  "avisos": [],
   "puestos": [
     {
       "boe_id": "BOE-A-2025-23853",
@@ -1005,7 +1002,5 @@
       "pagina_pdf": ""
     }
   ],
-  "version_extractor": 2,
-  "pdf_tablas_reconocidas": 78,
-  "pdf_puestos_anadidos": 0
+  "version_extractor": 4
 }
